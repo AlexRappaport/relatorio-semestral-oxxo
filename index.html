@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OXXO · Relatório de Operação · Dez/2025–Jun/2026</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzY0IiBoZWlnaHQ9IjM4MCIgdmlld0JveD0iMCAwIDM2NCAzODAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTgxLjA4IDY5Ljk0QzUxLjIzIDEwMC4xNCAzMi44IDE0MS42NCAzMi44IDE4Ny40N0MzMi44IDIzMy4yOSA1MS4yMyAyNzQuNzkgODEuMDggMzA0Ljk5QzMzLjY5IDI4NyAwIDI0MS4xNyAwIDE4Ny40N0MwIDEzMy43NyAzMy42OSA4Ny45MyA4MS4wOCA2OS45NFoiIGZpbGw9IiMyMjIyMjIiLz48cGF0aCBkPSJNMzYxLjQ5IDE0OC4wMUMzNTAuOTkgMTA2Ljg3IDMyNC45IDY5LjcgMjg1LjYyIDQ2LjFDMjQ2LjM1IDIyLjUgMjAxLjI2IDE2LjkyIDE2MC4wMyAyNi45NUMxOTkuODQgLTQuNDIgMjU2LjQ5IC05LjcgMzAyLjUyIDE3Ljk3QzM0OC41NSA0NS42MiAzNzAuNDkgOTguMSAzNjEuNDkgMTQ4LjAxWiIgZmlsbD0iIzIyMjIyMiIvPjxwYXRoIGQ9Ik0zNjEuNDkgMjMxLjEzQzM1MC45OSAyNzIuMjcgMzI0LjkgMzA5LjQ1IDI4NS42MiAzMzMuMDVDMjQ2LjM1IDM1Ni42NSAyMDEuMjYgMzYyLjIyIDE2MC4wMyAzNTIuMkMxOTkuODQgMzgzLjU2IDI1Ni40OSAzODguODQgMzAyLjUyIDM2MS4xOEMzNDguNTUgMzMzLjUyIDM3MC40OSAyODEuMDQgMzYxLjQ5IDIzMS4xM1oiIGZpbGw9IiMyMjIyMjIiLz48L3N2Zz4=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js" crossorigin="anonymous"></script>
+<style>
+:root{--bg:#F5F5F5;--card:#FFFFFF;--card-warm:#F9EDE4;--text:#222222;--text-mid:#666666;--text-light:#999999;--orange:#FFBA86;--orange-dark:#b35a00;--blue:#8AA5FF;--blue-light:#bacaff;--amber:#db9865;--radius:16px;--radius-sm:10px;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;}
+.hdr{background:#222222;color:#fff;padding:20px 40px;display:flex;align-items:center;justify-content:space-between;}
+.hdr-left{display:flex;align-items:center;gap:16px;}
+.hdr-title{font-family:'Libre Caslon Text',serif;font-size:17px;color:#fff;}
+.hdr-sub{font-size:11px;color:rgba(255,255,255,0.5);margin-top:2px;}
+.hdr-right{display:flex;align-items:center;gap:16px;}
+.hdr-badge{font-size:11px;color:rgba(255,255,255,0.6);border:1px solid rgba(255,255,255,0.2);padding:5px 14px;border-radius:20px;}
+.hdr-div{width:1px;height:28px;background:rgba(255,255,255,0.2);}
+.nav{background:var(--card);border-bottom:1px solid rgba(0,0,0,0.08);padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:48px;position:sticky;top:0;z-index:100;}
+.nav-tabs{display:flex;}
+.nav-tab{font-size:13px;font-weight:500;color:var(--text-light);cursor:pointer;padding:0 20px;height:48px;border-bottom:2px solid transparent;border-top:none;border-left:none;border-right:none;transition:color .15s,border-color .15s;white-space:nowrap;background:none;font-family:'Inter',sans-serif;}
+.nav-tab:hover{color:var(--text);}
+.nav-tab.active{color:var(--text);border-bottom-color:var(--orange-dark);font-weight:600;}
+.nav-meta{font-size:12px;color:var(--text-light);white-space:nowrap;}
+.screen{display:none;padding:40px;max-width:1200px;margin:0 auto;}
+.screen.active{display:block;}
+.screen-header{margin-bottom:28px;}
+.screen-header h1{font-family:'Libre Caslon Text',serif;font-size:24px;margin-bottom:4px;}
+.screen-header p{font-size:13px;color:var(--text-mid);}
+.kpi-row{display:grid;gap:12px;margin-bottom:28px;}
+.kpi-row.cols5{grid-template-columns:repeat(5,1fr);}
+.kpi-row.cols4{grid-template-columns:repeat(4,1fr);}
+.kpi-row.cols3{grid-template-columns:repeat(3,1fr);}
+.kpi-card{background:var(--card);border-radius:var(--radius);padding:20px 22px;border:1px solid rgba(0,0,0,0.06);transition:box-shadow .15s,transform .15s;cursor:default;}
+.kpi-card:hover{box-shadow:0 4px 14px rgba(0,0,0,0.08);transform:translateY(-1px);}
+.kpi-label{font-size:11px;font-weight:500;color:var(--text-mid);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;}
+.kpi-value{font-family:'Libre Caslon Text',serif;font-size:28px;line-height:1;color:var(--text);}
+.kpi-sub{font-size:12px;color:var(--text-light);margin-top:4px;line-height:1.4;}
+.kpi-card.hi-orange .kpi-value{color:var(--orange-dark);}
+.kpi-card.hi-blue .kpi-value{color:#5577dd;}
+.tier-row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:28px;}
+.tier-card{background:var(--card);border-radius:var(--radius);padding:20px 22px;border:1px solid rgba(0,0,0,0.06);position:relative;overflow:hidden;transition:box-shadow .15s,transform .15s;cursor:default;}
+.tier-card:hover{box-shadow:0 4px 14px rgba(0,0,0,0.08);transform:translateY(-1px);}
+.tier-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;}
+.tier-card.t1::before{background:var(--orange-dark);}
+.tier-card.t2::before{background:var(--orange);}
+.tier-card.t3::before{background:#ddd;}
+.tier-card.cd::before{background:var(--blue);}
+.tier-badge{display:inline-block;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;margin-bottom:10px;}
+.t1 .tier-badge{background:#fdf0e6;color:var(--orange-dark);}
+.t2 .tier-badge{background:#fff5ee;color:#c47a30;}
+.t3 .tier-badge{background:#f5f5f5;color:#888;}
+.cd .tier-badge{background:#e8eeff;color:#4466cc;}
+.tier-count{font-family:'Libre Caslon Text',serif;font-size:28px;color:var(--text);line-height:1;margin-bottom:6px;}
+.tier-breakdown{font-size:12px;color:var(--text-light);line-height:1.6;}
+.chart-row{display:grid;gap:16px;margin-bottom:20px;}
+.chart-row.one{grid-template-columns:1fr;}
+.chart-row.two{grid-template-columns:1fr 1fr;}
+.chart-row.two-third{grid-template-columns:2fr 1fr;}
+.chart-card{background:var(--card);border-radius:var(--radius);padding:24px;border:1px solid rgba(0,0,0,0.06);transition:box-shadow .15s,transform .15s;cursor:default;}
+.chart-card:hover{box-shadow:0 4px 14px rgba(0,0,0,0.08);transform:translateY(-1px);}
+.chart-title{font-family:'Libre Caslon Text',serif;font-size:17px;margin-bottom:4px;}
+.chart-insight{font-size:12px;color:var(--text-mid);line-height:1.5;margin-bottom:16px;}
+.chart-inner{background:var(--card-warm);border-radius:var(--radius-sm);padding:20px;}
+.sec-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-light);margin-bottom:12px;margin-top:4px;}
+.sec-label.orange{color:var(--orange-dark);}
+.data-table{width:100%;border-collapse:collapse;font-size:12px;}
+.data-table th{text-align:left;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--text-light);padding:6px 10px;border-bottom:1px solid rgba(0,0,0,0.08);white-space:nowrap;background:var(--card-warm);}
+.data-table td{padding:9px 10px;border-bottom:1px solid rgba(0,0,0,0.04);vertical-align:middle;}
+.data-table tbody tr:last-child td{border-bottom:none;}
+.data-table tbody tr:hover td{background:rgba(0,0,0,0.02);}
+.badge{display:inline-block;font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;}
+.rank-bar-wrap{background:rgba(0,0,0,0.06);border-radius:3px;height:6px;flex:1;overflow:hidden;min-width:40px;}
+.rank-bar-fill{height:100%;border-radius:3px;}
+.insight-black{background:#222;border-radius:var(--radius);padding:40px 48px;margin-bottom:20px;transition:transform .15s,box-shadow .15s;cursor:default;}
+.insight-black:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.25);}
+.insight-black .tag{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--orange);text-transform:uppercase;margin-bottom:20px;}
+.insight-black .headline{font-family:'Libre Caslon Text',serif;font-size:26px;line-height:1.35;color:#fff;margin-bottom:14px;}
+.insight-black .body{font-size:14px;line-height:1.7;color:rgba(255,255,255,0.6);max-width:700px;}
+.insight-cards{display:flex;flex-direction:column;gap:12px;margin-bottom:32px;}
+.insight-card{background:var(--card);border-radius:var(--radius);padding:20px 24px;border:1px solid rgba(0,0,0,0.06);display:flex;gap:20px;align-items:flex-start;transition:box-shadow .15s,transform .15s;cursor:default;}
+.insight-card:hover{box-shadow:0 4px 14px rgba(0,0,0,0.08);transform:translateY(-1px);}
+.insight-num{font-size:12px;font-weight:600;color:var(--orange-dark);flex-shrink:0;padding-top:3px;width:20px;}
+.insight-title{font-family:'Libre Caslon Text',serif;font-size:15px;line-height:1.35;margin-bottom:6px;}
+.insight-body{font-size:12px;line-height:1.65;color:var(--text-mid);}
+.falha-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,0.04);}
+.falha-row:last-child{border-bottom:none;}
+@media(max-width:900px){
+  .hdr{padding:16px 20px;flex-wrap:wrap;gap:12px;}
+  .hdr-right{flex-wrap:wrap;gap:8px;}
+  .nav{padding:0 16px;height:auto;overflow-x:auto;}
+  .nav-tabs{gap:0;}
+  .screen{padding:20px 16px;}
+  .kpi-row{grid-template-columns:repeat(2,1fr);}
+  .kpi-row.cols5{grid-template-columns:repeat(2,1fr);}
+  .tier-row{grid-template-columns:repeat(2,1fr);}
+  .chart-row.two{grid-template-columns:1fr;}
+  .chart-row.two-third{grid-template-columns:1fr;}
+  .insight-black{padding:24px 20px;}
+  .insight-black .headline{font-size:20px;}
+  .insight-cards{gap:8px;}
+  .insight-card{padding:16px;}
+  .hdr-div{display:none;}
+}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <div class="hdr-left">
+    <svg width="36" height="38" viewBox="0 0 364 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M81.08 69.94C51.23 100.14 32.8 141.64 32.8 187.47C32.8 233.29 51.23 274.79 81.08 304.99C33.69 287 0 241.17 0 187.47C0 133.77 33.69 87.93 81.08 69.94Z" fill="white" fill-opacity="0.9"/>
+      <path d="M361.49 148.01C350.99 106.87 324.9 69.7 285.62 46.1C246.35 22.5 201.26 16.92 160.03 26.95C199.84 -4.42 256.49 -9.7 302.52 17.97C348.55 45.62 370.49 98.1 361.49 148.01Z" fill="white" fill-opacity="0.9"/>
+      <path d="M361.49 231.13C350.99 272.27 324.9 309.45 285.62 333.05C246.35 356.65 201.26 362.22 160.03 352.2C199.84 383.56 256.49 388.84 302.52 361.18C348.55 333.52 370.49 281.04 361.49 231.13Z" fill="white" fill-opacity="0.9"/>
+    </svg>
+    <div>
+      <div class="hdr-title">OXXO · Gestão de Resíduos</div>
+      <div class="hdr-sub">Relatório de Inteligência em Resíduos · Musa</div>
+    </div>
+  </div>
+  <div class="hdr-right">
+    <div class="hdr-badge">Dez/2025 – Jun/2026</div>
+    <div class="hdr-div"></div>
+    <svg width="72" height="22" viewBox="0 0 120 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <text x="0" y="26" font-family="Inter,sans-serif" font-weight="800" font-size="28" fill="white" opacity="0.85">OXXO</text>
+    </svg>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showTab('geral',this)">Visão Geral</button>
+    <button class="nav-tab" onclick="showTab('rede',this)">Eficiência Operacional</button>
+    <button class="nav-tab" onclick="showTab('residuos',this)">Impacto Ambiental</button>
+    <button class="nav-tab" onclick="showTab('insights',this)">Insights</button>
+  </div>
+  <span class="nav-meta">Dez/2025 – Jun/2026 · 115 lojas ativas · 1 CD</span>
+</div>
+
+<!-- ABA 1: VISÃO GERAL -->
+<div id="screen-geral" class="screen active">
+  <div class="screen-header">
+    <h1>Visão Geral</h1>
+    <p>Resumo da operação · Dez/2025 – Jun/2026 (parcial) · São Paulo, Guarulhos e Cajamar</p>
+  </div>
+
+  <!-- KPI ROW 1: tamanho da operação -->
+  <div class="sec-label">Tamanho da Operação</div>
+  <div class="kpi-row cols5">
+    <div class="kpi-card hi-orange">
+      <div class="kpi-label">Coletas realizadas</div>
+      <div class="kpi-value">24.335</div>
+      <div class="kpi-sub">Dez/2025 – Jun/2026 · 208 dias</div>
+    </div>
+    <div class="kpi-card hi-blue">
+      <div class="kpi-label">Peso coletado</div>
+      <div class="kpi-value">835<span style="font-family:'Inter',sans-serif;font-size:14px;font-weight:400"> t</span></div>
+      <div class="kpi-sub">toneladas · lojas + CD Cajamar</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Lojas ativas</div>
+      <div class="kpi-value">115</div>
+      <div class="kpi-sub">com coleta em Jun/26 · de 159 cadastradas</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">MTRs emitidos</div>
+      <div class="kpi-value">41.967</div>
+      <div class="kpi-sub">manifestos de transporte de resíduos</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Operadores ativos</div>
+      <div class="kpi-value">10</div>
+      <div class="kpi-sub">transportadores e receptores · 9 tipos de resíduo</div>
+    </div>
+  </div>
+
+  <!-- TIERS DE GERAÇÃO -->
+  <div class="sec-label">Tiers de geração — peso total · lojas com 2+ meses de operação</div>
+  <div class="tier-row">
+    <div class="tier-card cd">
+      <div class="tier-badge">CD · Cajamar</div>
+      <div class="tier-range" style="font-size:12px;color:var(--text-mid);margin-bottom:6px">Centro de Distribuição</div>
+      <div class="tier-count" style="font-size:32px">341 t</div>
+      <div class="tier-breakdown">41% de todo o peso coletado<br>1 unidade · operação contínua<br>maior gerador da rede</div>
+    </div>
+    <div class="tier-card t1">
+      <div class="tier-badge">Tier 1 — alta geração</div>
+      <div class="tier-range" style="font-size:12px;color:var(--text-mid);margin-bottom:6px">acima de 7,6t no período</div>
+      <div class="tier-count">204 t</div>
+      <div class="tier-breakdown">20 lojas · média 10,2t/loja<br>operação densa e regular</div>
+    </div>
+    <div class="tier-card t2">
+      <div class="tier-badge">Tier 2 — geração regular</div>
+      <div class="tier-range" style="font-size:12px;color:var(--text-mid);margin-bottom:6px">6,1t – 7,6t no período</div>
+      <div class="tier-count">133 t</div>
+      <div class="tier-breakdown">20 lojas · média 6,7t/loja<br>frequência bem calibrada</div>
+    </div>
+    <div class="tier-card t3">
+      <div class="tier-badge">Tier 3 — geração média</div>
+      <div class="tier-range" style="font-size:12px;color:var(--text-mid);margin-bottom:6px">4,2t – 6,1t no período</div>
+      <div class="tier-count">104 t</div>
+      <div class="tier-breakdown">20 lojas · média 5,2t/loja<br>potencial de crescimento</div>
+    </div>
+    <div class="tier-card" style="background:var(--card);border-radius:var(--radius);padding:20px 22px;border:1px solid rgba(0,0,0,0.06);position:relative;overflow:hidden;transition:box-shadow .15s,transform .15s;cursor:default;">
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#eee"></div>
+      <div class="tier-badge" style="background:#f5f5f5;color:#888">Tier 4 — geração baixa</div>
+      <div class="tier-range" style="font-size:12px;color:var(--text-mid);margin-bottom:6px">abaixo de 4,2t</div>
+      <div class="tier-count" style="color:#aaa">42 t</div>
+      <div class="tier-breakdown">19 lojas · média 2,2t/loja<br>frequência a calibrar</div>
+    </div>
+  </div>
+
+  <!-- EVOLUÇÃO MENSAL -->
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">Evolução mensal de coletas e cobertura da rede</div>
+      <div class="chart-insight">Duas ondas de crescimento em 7 meses — Fevereiro com ativações pontuais no período do Carnaval, Junho com lojas que já têm recorrência estabelecida. São perfis diferentes: uma loja ativada em Fevereiro e uma ativada em Junho não estão no mesmo estágio. O número de coletas não acompanha o ritmo de lojas — e não precisa. Mais coletas não é melhor resultado. O objetivo é calibrar o volume certo para cada loja.</div>
+      <div class="chart-inner" style="height:280px;position:relative"><canvas id="c_mensal"></canvas></div>
+      <div style="display:flex;gap:20px;margin-top:14px;font-size:12px;color:var(--text-mid)">
+        <span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#FFBA86;vertical-align:middle;margin-right:5px"></span>Coletas realizadas</span>
+        <span><span style="display:inline-block;width:18px;height:2px;background:#5577dd;vertical-align:middle;margin-right:5px;display:inline-block"></span>Lojas ativas</span>
+        <span style="color:var(--text-light)">· Jun/26 parcial</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MIX RESIDUOS -->
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">Mix de resíduos — o que a rede descarta</div>
+      <div class="chart-insight">Reciclável lidera em número de coletas — mas Rejeito e Não Reciclável juntos somam 41% do volume. São o mesmo material físico com destinos diferentes: coprocessamento ou aterro. Reduzir essa fração e ampliar Reciclável e Papelão é o caminho para uma operação com mais valor e menos custo de destinação.</div>
+      <div style="overflow:hidden;border-radius:var(--radius-sm);border:1px solid rgba(0,0,0,0.06)">
+        <table class="data-table">
+          <thead><tr><th>Resíduo</th><th>Destinação</th><th style="text-align:right">Coletas</th><th style="min-width:200px">Participação</th></tr></thead>
+          <tbody>
+            <tr><td style="font-weight:500">Reciclável</td><td><span class="badge" style="background:#e8eeff;color:#4466cc">Reciclagem</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">6.314</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">25,9%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:100%;background:#8AA5FF"></div></div></div></td></tr>
+            <tr><td style="font-weight:500">Rejeito</td><td><span class="badge" style="background:#fff5ee;color:#c47a30">Coprocessamento</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">5.167</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">21,2%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:82%;background:#db9865"></div></div></div></td></tr>
+            <tr><td style="font-weight:500">Não Reciclável</td><td><span class="badge" style="background:#f5f5f5;color:#888">Aterro</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">4.855</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">19,9%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:77%;background:#ddd"></div></div></div></td></tr>
+            <tr><td style="font-weight:500">Orgânico</td><td><span class="badge" style="background:#e8eeff;color:#4466cc">Compostagem</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">4.324</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">17,7%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:68%;background:#bacaff"></div></div></div></td></tr>
+            <tr><td style="font-weight:500">Papelão</td><td><span class="badge" style="background:#e8eeff;color:#4466cc">Reciclagem</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">3.620</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">14,9%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:57%;background:#8AA5FF"></div></div></div></td></tr>
+            <tr><td style="font-weight:500">Vidro</td><td><span class="badge" style="background:#e8eeff;color:#4466cc">Reciclagem</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">24</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">0,1%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:1%;background:#8AA5FF"></div></div></div></td></tr>
+            <tr><td style="font-weight:500">Efluente</td><td><span class="badge" style="background:#f5f5f5;color:#888">Tratamento de Efluentes</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">17</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">0,1%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:1%;background:#ddd"></div></div></div></td></tr>
+            <tr><td style="font-weight:500">Madeira - RCC</td><td><span class="badge" style="background:#f5f5f5;color:#888">Reciclagem</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">10</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">&lt;0,1%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:1%;background:#ddd"></div></div></div></td></tr>
+            <tr><td style="font-weight:500">Madeira - RSU</td><td><span class="badge" style="background:#f5f5f5;color:#888">Aterro</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">2</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">&lt;0,1%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:1%;background:#ddd"></div></div></div></td></tr>
+            <tr><td style="font-weight:500">Sucata Metálica</td><td><span class="badge" style="background:#e8eeff;color:#4466cc">Reciclagem</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">2</td><td><div style="display:flex;align-items:center;gap:8px"><span style="min-width:34px;color:var(--text-mid)">&lt;0,1%</span><div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:1%;background:#8AA5FF"></div></div></div></td></tr>
+            <tr style="font-weight:600;background:rgba(0,0,0,0.025)"><td>Total</td><td></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">24.335</td><td style="color:var(--text-light)">100%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- TREEMAP DESTINAÇÃO -->
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">Para onde vai cada tonelada</div>
+      <div class="chart-insight">835 toneladas rastreadas, destino documentado para cada uma. Reciclagem lidera — mas 260t são Papelão do CD Cajamar. Tirando o CD, o perfil das lojas é diferente. Os 31% de aterro são o número que o OXXO vai precisar justificar nos relatórios ESG — e a Musa já tem o dado para acompanhar sua redução.</div>
+      <div id="oxxo-treemap" style="background:var(--card-warm);border-radius:var(--radius-sm);padding:10px;margin-top:4px;position:relative;"></div>
+    </div>
+  </div>
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">Sazonalidade — coletas mensais por resíduo</div>
+      <div class="chart-insight">Rejeito e Não Reciclável são o mesmo material — a diferença é o destino. A partir de Abril, mais volume passou a ir para aterro e menos para coprocessamento. Uma decisão com lógica financeira: aterro tem custo menor. O dado está aqui para que o OXXO possa acompanhar esse tradeoff entre custo e impacto ambiental ao longo do tempo.</div>
+      <div class="chart-inner" style="height:280px;position:relative"><canvas id="c_sazo"></canvas></div>
+      <div id="sazo-legend" style="display:flex;gap:20px;flex-wrap:wrap;margin-top:14px;font-size:12px;color:var(--text-mid)"></div>
+    </div>
+  </div>
+
+  <!-- TOP 10 / BOTTOM 10 -->
+  <div class="chart-row two">
+    <div class="chart-card">
+      <div class="chart-title" style="display:flex;align-items:center;gap:10px;margin-bottom:4px">Top 10 lojas <span style="font-family:'Inter',sans-serif;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#fdf0e6;color:var(--orange-dark)">maior peso coletado</span></div>
+      <div class="chart-insight" style="margin-bottom:14px">Câmbio gera quase o dobro do segundo colocado. 9 das 10 estão em São Paulo capital — nenhuma em Guarulhos. O padrão de alto volume está concentrado geograficamente e tem nome.</div>
+      <div style="overflow-x:auto">
+        <table class="data-table">
+          <thead><tr><th>#</th><th>Loja</th><th>Cidade</th><th>Tier</th><th style="text-align:right">Total</th><th style="text-align:right">Média/mês</th></tr></thead>
+          <tbody>
+            <tr><td style="color:var(--orange-dark);font-weight:600">1</td><td>Câmbio</td><td>São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">23,0 t</td><td style="text-align:right;color:var(--text-mid)">3,83 t</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">2</td><td>Galpão Consolação</td><td>São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">15,7 t</td><td style="text-align:right;color:var(--text-mid)">2,25 t</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">3</td><td>Evans Cumaí</td><td>São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">12,8 t</td><td style="text-align:right;color:var(--text-mid)">1,83 t</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">4</td><td>Adega</td><td>São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">11,3 t</td><td style="text-align:right;color:var(--text-mid)">1,61 t</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">5</td><td>Verdi</td><td>São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">11,0 t</td><td style="text-align:right;color:var(--text-mid)">1,57 t</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">6</td><td>Emilio II</td><td>Guarulhos</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">10,4 t</td><td style="text-align:right;color:var(--text-mid)">1,48 t</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">7</td><td>Flechas</td><td>São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">9,9 t</td><td style="text-align:right;color:var(--text-mid)">1,41 t</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">8</td><td>Sines</td><td>São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">9,9 t</td><td style="text-align:right;color:var(--text-mid)">1,41 t</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">9</td><td>Ju Clean</td><td>São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">9,4 t</td><td style="text-align:right;color:var(--text-mid)">1,56 t</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">10</td><td>Moreira Ranieri</td><td>São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#fdf0e6;color:var(--orange-dark)">T1</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif">9,0 t</td><td style="text-align:right;color:var(--text-mid)">1,28 t</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-title" style="display:flex;align-items:center;gap:10px;margin-bottom:4px">Bottom 10 lojas <span style="font-family:'Inter',sans-serif;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#f5f5f5;color:#888">menor peso coletado</span></div>
+      <div class="chart-insight" style="margin-bottom:14px">Bakery tem 3 meses de operação e 393 visitas sem resíduo. Lisbeth opera há 7 meses e ainda está no Tier 4. São perfis diferentes com o mesmo problema: frequência de coleta fora do ritmo real da loja.</div>
+      <div style="overflow-x:auto">
+        <table class="data-table">
+          <thead><tr><th>#</th><th>Loja</th><th>Cidade</th><th>Tier</th><th style="text-align:right">Total</th><th style="text-align:right">Meses</th></tr></thead>
+          <tbody>
+            <tr><td style="color:#bbb;font-weight:600">1</td><td style="color:var(--text-mid)">Guarulhense</td><td style="color:var(--text-mid)">Guarulhos</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">2,66 t</td><td style="text-align:right;color:var(--text-light)">4</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">2</td><td style="color:var(--text-mid)">Lisbeth</td><td style="color:var(--text-mid)">São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">2,49 t</td><td style="text-align:right;color:var(--text-light)">7</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">3</td><td style="color:var(--text-mid)">Viela Peternost</td><td style="color:var(--text-mid)">São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">1,83 t</td><td style="text-align:right;color:var(--text-light)">3</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">4</td><td style="color:var(--text-mid)">Duque York</td><td style="color:var(--text-mid)">São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">1,67 t</td><td style="text-align:right;color:var(--text-light)">3</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">5</td><td style="color:var(--text-mid)">Cervejeiros</td><td style="color:var(--text-mid)">São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">1,50 t</td><td style="text-align:right;color:var(--text-light)">3</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">6</td><td style="color:var(--text-mid)">Bakery</td><td style="color:var(--text-mid)">São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">1,24 t</td><td style="text-align:right;color:var(--text-light)">3</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">7</td><td style="color:var(--text-mid)">Santa Mônica</td><td style="color:var(--text-mid)">São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">0,64 t</td><td style="text-align:right;color:var(--text-light)">4</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">8</td><td style="color:var(--text-mid)">Rebouças Viana</td><td style="color:var(--text-mid)">São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">0,49 t</td><td style="text-align:right;color:var(--text-light)">3</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">9</td><td style="color:var(--text-mid)">Bubras</td><td style="color:var(--text-mid)">São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">0,09 t</td><td style="text-align:right;color:var(--text-light)">2</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">10</td><td style="color:var(--text-mid)">Artur De Azevedo</td><td style="color:var(--text-mid)">São Paulo</td><td><span style="font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:#f5f5f5;color:#aaa">T4</span></td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#bbb">0,09 t</td><td style="text-align:right;color:var(--text-light)">2</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+
+
+</div>
+
+<!-- ABAS PLACEHOLDER -->
+<div id="screen-rede" class="screen">
+  <div class="screen-header">
+    <h1>Eficiência Operacional</h1>
+    <p>Análise de falhas, disponibilidade de resíduo e performance por loja · Dez/2025 – Jun/2026</p>
+  </div>
+
+  <!-- KPIs eficiência -->
+  <div class="sec-label">Eficiência Operacional</div>
+  <div class="kpi-row cols5">
+    <div class="kpi-card">
+      <div class="kpi-label">Taxa de sucesso</div>
+      <div class="kpi-value">74,6<span style="font-family:'Inter',sans-serif;font-size:15px;font-weight:400">%</span></div>
+      <div class="kpi-sub">geral · inclui todas as causas de falha</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Disponibilidade do resíduo</div>
+      <div class="kpi-value">78,0<span style="font-family:'Inter',sans-serif;font-size:15px;font-weight:400">%</span></div>
+      <div class="kpi-sub">coletas com resíduo disponível na chegada</div>
+    </div>
+    <div class="kpi-card hi-orange">
+      <div class="kpi-label">Eficiência operacional</div>
+      <div class="kpi-value">96,8<span style="font-family:'Inter',sans-serif;font-size:15px;font-weight:400">%</span></div>
+      <div class="kpi-sub">performance da operação · excluindo indisponibilidade do ponto de coleta</div>
+    </div>
+    <div class="kpi-card" style="border-left:3px solid #FFBA86;">
+      <div class="kpi-label">Resíduo não encontrado</div>
+      <div class="kpi-value" style="color:var(--orange-dark)">83,1<span style="font-family:'Inter',sans-serif;font-size:15px;font-weight:400">%</span></div>
+      <div class="kpi-sub">das falhas · 6.875 coletas sem resíduo disponível</div>
+    </div>
+    <div class="kpi-card" style="border-left:3px solid #bacaff;">
+      <div class="kpi-label">Estabelecimento fechado</div>
+      <div class="kpi-value" style="color:#5577dd">7,2<span style="font-family:'Inter',sans-serif;font-size:15px;font-weight:400">%</span></div>
+      <div class="kpi-sub">das falhas · 594 lojas fechadas na chegada</div>
+    </div>
+  </div>
+
+  <!-- EVOLUÇÃO MENSAL EFICIÊNCIA -->
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">Como a operação evoluiu mês a mês</div>
+      <div class="chart-insight">Junho é o melhor mês do período — 81,5% de taxa de sucesso com a maior cobertura de lojas. A queda de Abril (67,3%) coincide com o pico de resíduo não encontrado: mais lojas, mesma frequência de coleta. O estabelecimento fechado em Março foi pontual e se normalizou. A tendência é positiva — mas a frequência ainda precisa se ajustar ao ritmo real de cada loja.</div>
+      <div class="chart-inner" style="height:280px;position:relative"><canvas id="c_ef_mensal"></canvas></div>
+      <div style="display:flex;flex-wrap:wrap;gap:20px;margin-top:14px;font-size:12px;color:var(--text-mid)">
+        <span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#FFBA86;vertical-align:middle;margin-right:5px"></span>Taxa de sucesso</span>
+        <span><span style="display:inline-block;width:18px;height:2px;background:var(--orange-dark);vertical-align:middle;margin-right:5px;display:inline-block"></span>Resíduo não encontrado (% das falhas)</span>
+        <span><span style="display:inline-block;width:18px;height:2px;background:#bacaff;vertical-align:middle;margin-right:5px;display:inline-block"></span>Estabelecimento fechado (% das falhas)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TURNO -->
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">Coletas realizadas por turno — mês a mês</div>
+      <div class="chart-insight">O padrão de turno muda significativamente ao longo do período — sinal de mudanças na operação de coleta. Noite dominou Jan/Fev, Madrugada disparou em Março e Maio, Tarde volta forte em Junho.</div>
+      <div id="turno-heatmap" style="margin-top:8px;overflow-x:auto"></div>
+    </div>
+  </div>
+
+  <!-- POR QUE AS COLETAS FALHAM -->
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">Por que as coletas falham?</div>
+      <div class="chart-insight">83% das falhas são por resíduo não encontrado — o caminhão chegou mas não havia resíduo disponível. Não é falha do transportador: é frequência de coleta acima do ritmo de geração da loja. A conversa com o OXXO precisa ser sobre calibrar a agenda.</div>
+      <div id="ef-falhas-chart" style="padding:8px 0"></div>
+    </div>
+  </div>
+
+  <!-- DIA DA SEMANA -->
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">Taxa de sucesso por dia da semana</div>
+      <div class="chart-insight">Segunda lidera — o acúmulo do fim de semana garante resíduo disponível. Sábado é o pior dia (69%) — lojas com horário reduzido e menos geração durante o dia.</div>
+      <div class="chart-inner" style="height:320px;position:relative"><canvas id="c_dow"></canvas></div>
+    </div>
+  </div>
+
+  <!-- TOP 10 / BOTTOM 10 disponibilidade -->
+  <div class="chart-row two">
+    <div class="chart-card">
+      <div class="chart-title" style="display:flex;align-items:center;gap:10px;margin-bottom:4px">Melhor disponibilidade <span style="font-family:'Inter',sans-serif;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#fdf0e6;color:var(--orange-dark)">Top 10 lojas</span></div>
+      <div class="chart-insight" style="margin-bottom:14px">Lojas onde o resíduo está pronto toda vez que o caminhão chega. Adega e Alfredo Pujol se destacam — 100% com alto volume, não só coletas pontuais.</div>
+      <div style="overflow-x:auto">
+        <table class="data-table">
+          <thead><tr><th>#</th><th>Loja</th><th style="text-align:right">Disponibilidade</th><th style="text-align:right">Coletas</th></tr></thead>
+          <tbody>
+            <tr><td style="color:var(--orange-dark);font-weight:600">1</td><td>Adega</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">176</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">2</td><td>Alfredo Pujol</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">172</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">3</td><td>Itaverava</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">90</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">4</td><td>UNG</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">90</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">5</td><td>Rota Celeste</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">89</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">6</td><td>Cacique</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">22</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">7</td><td>Comend. Muller</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">18</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">8</td><td>Branco Cast</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">13</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">9</td><td>Maria Tognini</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">12</td></tr>
+            <tr><td style="color:var(--orange-dark);font-weight:600">10</td><td>Mauricio Cardoso</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:var(--orange-dark)">100%</td><td style="text-align:right;color:var(--text-light)">10</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-title" style="display:flex;align-items:center;gap:10px;margin-bottom:4px">Menor disponibilidade <span style="font-family:'Inter',sans-serif;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#f5f5f5;color:#888">Bottom 10 lojas</span></div>
+      <div class="chart-insight" style="margin-bottom:14px">Bakery chega a 8,8% — de cada 10 visitas, 9 não encontram resíduo. São Francisco e Isabento também são casos críticos com alto volume de tentativas.</div>
+      <div style="overflow-x:auto">
+        <table class="data-table">
+          <thead><tr><th>#</th><th>Loja</th><th style="text-align:right">Disponibilidade</th><th style="text-align:right">Coletas</th><th style="text-align:right">S/ resíduo</th></tr></thead>
+          <tbody>
+            <tr><td style="color:#bbb;font-weight:600">1</td><td style="color:var(--text-mid)">Bakery</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#b35a00">8,8%</td><td style="text-align:right;color:var(--text-light)">38</td><td style="text-align:right;color:#b35a00;font-weight:500">393</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">2</td><td style="color:var(--text-mid)">Nex Pompeia</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#888">25,0%</td><td style="text-align:right;color:var(--text-light)">5</td><td style="text-align:right;color:var(--text-light)">15</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">3</td><td style="color:var(--text-mid)">Pompeia Bastos</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#888">30,0%</td><td style="text-align:right;color:var(--text-light)">6</td><td style="text-align:right;color:var(--text-light)">14</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">4</td><td style="color:var(--text-mid)">Isabento</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#b35a00">42,1%</td><td style="text-align:right;color:var(--text-light)">307</td><td style="text-align:right;color:#b35a00;font-weight:500">423</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">5</td><td style="color:var(--text-mid)">Est. Higienópolis</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#888">42,9%</td><td style="text-align:right;color:var(--text-light)">6</td><td style="text-align:right;color:var(--text-light)">8</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">6</td><td style="color:var(--text-mid)">São Francisco</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#b35a00">49,3%</td><td style="text-align:right;color:var(--text-light)">189</td><td style="text-align:right;color:#b35a00;font-weight:500">194</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">7</td><td style="color:var(--text-mid)">Carcow</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#888">50,0%</td><td style="text-align:right;color:var(--text-light)">6</td><td style="text-align:right;color:var(--text-light)">6</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">8</td><td style="color:var(--text-mid)">Canto do Forte</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#888">50,0%</td><td style="text-align:right;color:var(--text-light)">5</td><td style="text-align:right;color:var(--text-light)">5</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">9</td><td style="color:var(--text-mid)">Guilhermina</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#888">53,8%</td><td style="text-align:right;color:var(--text-light)">7</td><td style="text-align:right;color:var(--text-light)">6</td></tr>
+            <tr><td style="color:#bbb;font-weight:600">10</td><td style="color:var(--text-mid)">Bramo</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;color:#888">54,5%</td><td style="text-align:right;color:var(--text-light)">6</td><td style="text-align:right;color:var(--text-light)">5</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- CD CAJAMAR -->
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">CD Cajamar — eficiência operacional</div>
+      <div class="chart-insight">O CD opera em 89,1% de taxa de sucesso — consistentemente acima da média da rede (74,6%). O principal motivo de falha é resíduo não encontrado (81,6%), mesmo padrão da rede mas em menor escala. "Coleta não autorizada" aparece pontualmente em Fevereiro — 4 ocorrências — possivelmente restrição de acesso ao CD em horários específicos.</div>
+      <div class="chart-inner" style="height:260px;position:relative"><canvas id="c_cd_mensal"></canvas></div>
+      <div style="display:flex;flex-wrap:wrap;gap:20px;margin-top:14px;font-size:12px;color:var(--text-mid)">
+        <span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#8AA5FF;vertical-align:middle;margin-right:5px"></span>Coletas realizadas</span>
+        <span><span style="display:inline-block;width:18px;height:2px;background:#b35a00;vertical-align:middle;margin-right:5px;display:inline-block"></span>Taxa de sucesso</span>
+        <span style="color:var(--text-light)">· Média da rede: 74,6%</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+<div id="screen-residuos" class="screen">
+  <div class="screen-header">
+    <h1>Impacto Ambiental</h1>
+    <p>Estimativas baseadas em metodologias Planton, Eu Reciclo, WRAP, ABRELPE e EMBRAPA · Dez/2025 – Jun/2026</p>
+  </div>
+
+  <!-- KPIs impacto -->
+  <div class="sec-label">Resumo do impacto — Dez/2025 – Jun/2026</div>
+  <div class="kpi-row cols4">
+    <div class="kpi-card" style="border-top:3px solid var(--orange-dark)">
+      <div class="kpi-label">CO₂ evitado</div>
+      <div class="kpi-value hi-orange">526<span style="font-family:'Inter',sans-serif;font-size:14px;font-weight:400"> tCO₂e</span></div>
+      <div class="kpi-sub">pela valorização de recicláveis e papelão</div>
+    </div>
+    <div class="kpi-card" style="border-top:3px solid var(--orange)">
+      <div class="kpi-label">Resíduo desviado de aterro</div>
+      <div class="kpi-value">574<span style="font-family:'Inter',sans-serif;font-size:14px;font-weight:400"> t</span></div>
+      <div class="kpi-sub">68,7% do total coletado não foi para aterro</div>
+    </div>
+    <div class="kpi-card" style="border-top:3px solid var(--blue)">
+      <div class="kpi-label">Energia via coprocessamento</div>
+      <div class="kpi-value hi-blue">383<span style="font-family:'Inter',sans-serif;font-size:14px;font-weight:400"> MWh</span></div>
+      <div class="kpi-sub">gerada pelo Rejeito em cimenteiras</div>
+    </div>
+    <div class="kpi-card" style="border-top:3px solid var(--blue-light)">
+      <div class="kpi-label">Adubo potencial</div>
+      <div class="kpi-value">20<span style="font-family:'Inter',sans-serif;font-size:14px;font-weight:400"> t</span></div>
+      <div class="kpi-sub">de composto orgânico · 67t × 30% conversão</div>
+    </div>
+  </div>
+
+  <!-- ESCALA DO IMPACTO -->
+  <div class="sec-label">Escala do impacto</div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px">
+
+    <div class="chart-card" style="display:flex;flex-direction:column;gap:8px;padding:24px;border-top:3px solid var(--orange-dark)">
+      <div style="width:36px;height:36px;background:#fdf0e6;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:2px">
+        <svg viewBox="0 0 512.000000 512.000000" width="22" height="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"
+fill="#b35a00" stroke="none">
+<path d="M2285 4364 c-22 -2 -96 -9 -165 -15 -486 -43 -920 -182 -1099 -353
+-111 -107 -221 -292 -337 -566 l-52 -125 -274 -5 c-242 -4 -276 -7 -300 -23
+-28 -20 -58 -73 -58 -105 0 -42 82 -408 96 -430 30 -46 72 -62 166 -62 l87 0
+-52 -77 c-59 -87 -108 -197 -134 -300 -26 -103 -23 -332 6 -438 39 -144 125
+-299 215 -384 l36 -35 0 -270 c0 -302 5 -324 69 -379 54 -45 85 -49 382 -45
+l276 3 36 27 c73 57 81 78 87 228 l5 135 1285 0 1285 0 5 -135 c6 -150 14
+-171 87 -228 l36 -27 276 -3 c297 -4 328 0 382 45 64 54 69 78 69 372 l0 263
+48 53 c99 108 163 227 203 376 32 117 32 337 1 452 -28 101 -87 226 -146 305
+l-46 62 93 0 c99 0 140 15 171 62 15 22 96 387 96 430 0 32 -29 85 -58 105
+-24 16 -58 19 -301 23 l-273 5 -52 125 c-114 276 -208 433 -330 556 -70 69
+-97 88 -196 137 -224 110 -491 179 -860 223 -127 14 -666 28 -765 18z m735
+-408 c332 -41 566 -103 735 -194 92 -50 148 -120 230 -287 59 -119 155 -353
+155 -375 0 -6 -582 -10 -1580 -10 -1122 0 -1580 3 -1580 11 0 6 20 61 44 122
+96 245 194 427 262 486 145 128 533 229 1019 265 114 9 597 -4 715 -18z
+m-1844 -1527 c305 -56 423 -431 204 -649 -149 -150 -391 -150 -540 0 -215 214
+-110 580 185 645 76 17 80 17 151 4z m2980 -20 c204 -76 301 -321 207 -520
+-96 -204 -334 -280 -538 -172 -49 26 -126 106 -153 159 -73 146 -44 331 71
+446 109 108 266 141 413 87z"/>
+</g></svg>
+      </div>
+      <div style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-light)">CO&#8322; evitado equivale a</div>
+      <div style="font-size:13px;color:var(--text-mid);margin-top:2px">carros fora de circula&#231;&#227;o</div>
+      <div style="font-family:'Libre Caslon Text',serif;font-size:48px;line-height:1;color:var(--orange-dark);margin:4px 0">114</div>
+      <div style="font-size:13px;color:var(--text-mid)">por 1 ano</div>
+      <div style="font-size:10px;color:var(--text-light);margin-top:auto;padding-top:12px">526 tCO&#8322;e &#247; 4,6 t/carro/ano &middot; ref. EPA</div>
+    </div>
+
+    <div class="chart-card" style="display:flex;flex-direction:column;gap:8px;padding:24px;border-top:3px solid var(--orange)">
+      <div style="width:36px;height:36px;background:#fff4ec;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:2px">
+        <svg viewBox="0 0 512 512" width="22" height="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"
+fill="#FFBA86" stroke="none">
+<path d="M2685 4793 c-52 -14 -1775 -708 -1811 -729 -59 -34 -129 -116 -156
+-182 l-23 -57 -3 -1592 -2 -1591 -158 -4 c-156 -3 -159 -3 -195 -31 -47 -35
+-67 -74 -67 -127 0 -60 26 -107 75 -135 l42 -25 2172 0 c2399 0 2211 -5 2261
+63 36 47 39 131 8 176 -48 71 -62 76 -239 79 l-159 4 0 1307 c0 900 -3 1326
+-11 1366 -22 121 -95 217 -205 271 l-59 29 -397 3 -398 3 0 -1491 0 -1490
+-105 0 -105 0 -2 1933 -3 1932 -23 58 c-32 77 -116 168 -190 203 -45 21 -75
+27 -142 30 -47 2 -94 0 -105 -3z m-288 -1284 c43 -16 92 -69 104 -111 12 -46
+-1 -103 -33 -143 -43 -54 -48 -55 -548 -55 -500 0 -505 1 -548 55 -68 86 -38
+207 63 251 39 17 917 20 962 3z m41 -767 c97 -70 86 -219 -22 -271 -41 -20
+-58 -21 -496 -21 -438 0 -455 1 -496 21 -91 44 -118 161 -54 241 45 58 42 58
+560 55 l475 -2 33 -23z m-7 -745 c49 -32 83 -105 74 -159 -9 -54 -64 -111
+-120 -127 -55 -15 -875 -15 -930 0 -56 16 -111 73 -120 127 -9 54 25 127 74
+159 l34 23 477 0 477 0 34 -23z m-34 -728 c43 -16 92 -69 104 -111 12 -46 -1
+-103 -33 -143 -43 -54 -48 -55 -548 -55 -500 0 -505 1 -548 55 -68 86 -38 207
+63 251 39 17 917 20 962 3z"/>
+</g></svg>
+      </div>
+      <div style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-light)">Res&#237;duo desviado equivale a</div>
+      <div style="font-size:13px;color:var(--text-mid);margin-top:2px">andares de um pr&#233;dio</div>
+      <div style="font-family:'Libre Caslon Text',serif;font-size:48px;line-height:1;color:var(--orange-dark);margin:4px 0">3</div>
+      <div style="font-size:13px;color:var(--text-mid)">preenchidos de res&#237;duo</div>
+      <div style="font-size:10px;color:var(--text-light);margin-top:auto;padding-top:12px">574t &#247; 0,3 t/m&#179; &#247; 750 m&#179;/andar &middot; ref. ABRELPE</div>
+    </div>
+
+    <div class="chart-card" style="display:flex;flex-direction:column;gap:8px;padding:24px;border-top:3px solid var(--blue)">
+      <div style="width:36px;height:36px;background:#eef1ff;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:2px">
+        <svg viewBox="0 0 512 512" width="22" height="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"
+fill="#8AA5FF" stroke="none">
+<path d="M3016 5088 c-44 -42 -2143 -2888 -2156 -2924 -14 -35 3 -87 37 -114
+25 -20 39 -20 674 -20 377 0 649 -4 649 -9 0 -5 -65 -432 -145 -949 -80 -517
+-145 -955 -145 -972 0 -23 10 -42 35 -67 32 -32 40 -35 77 -30 27 4 50 15 68
+34 45 46 2139 2890 2150 2919 14 35 -3 87 -37 114 -25 20 -39 20 -674 20 -377
+0 -649 4 -649 9 0 5 65 432 145 949 80 517 145 955 145 972 0 23 -10 42 -34
+66 -46 46 -93 47 -140 2z"/>
+</g></svg>
+      </div>
+      <div style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-light)">Energia gerada equivale a</div>
+      <div style="font-size:13px;color:var(--text-mid);margin-top:2px">lojas OXXO abastecidas</div>
+      <div style="font-family:'Libre Caslon Text',serif;font-size:48px;line-height:1;color:#5577dd;margin:4px 0">30</div>
+      <div style="font-size:13px;color:var(--text-mid)">por 1 m&#234;s</div>
+      <div style="font-size:10px;color:var(--text-light);margin-top:auto;padding-top:12px">383 MWh &#247; 13 MWh/loja/m&#234;s &middot; ref. ANEEL 2023</div>
+    </div>
+
+    <div class="chart-card" style="display:flex;flex-direction:column;gap:8px;padding:24px;border-top:3px solid var(--blue-light)">
+      <div style="width:36px;height:36px;background:#f0f4ff;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:2px">
+        <svg viewBox="0 0 2134 2134" width="22" height="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0.000000,2134.000000) scale(0.100000,-0.100000)"
+fill="#bacaff" stroke="none">
+<path d="M15710 21289 c-752 -45 -1499 -212 -2104 -471 -1054 -450 -1752
+-1181 -2196 -2297 -248 -624 -397 -1335 -446 -2123 l-6 -108 -227 0 c-124 0
+-417 11 -651 25 -1298 75 -1967 77 -2645 9 -906 -90 -1730 -345 -2433 -753
+-178 -103 -521 -330 -667 -441 -654 -496 -1177 -1151 -1538 -1924 -299 -640
+-503 -1382 -592 -2151 -64 -559 -71 -1219 -19 -1800 116 -1296 488 -2548 1065
+-3585 438 -787 969 -1534 1789 -2516 876 -1048 1259 -1461 1722 -1856 694
+-593 1390 -946 2203 -1117 487 -103 920 -136 1644 -128 496 6 621 11 1161 53
+524 40 770 86 1140 213 931 318 1780 972 2825 2176 331 381 931 1115 1227
+1500 432 564 802 1115 1083 1615 116 207 316 614 408 830 323 759 572 1725
+672 2605 49 435 70 1104 46 1497 -85 1422 -494 2633 -1218 3604 -282 378 -649
+747 -1028 1034 -827 627 -1914 1025 -3070 1125 -212 18 -603 34 -870 36 -104
+1 -181 3 -170 6 95 22 379 105 521 154 1195 409 1990 1138 2483 2277 186 429
+333 938 420 1457 51 302 91 712 91 936 l0 129 -242 -1 c-134 -1 -304 -6 -378
+-10z"/>
+</g></svg>
+      </div>
+      <div style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-light)">Adubo potencial gera</div>
+      <div style="font-size:13px;color:var(--text-mid);margin-top:2px">toneladas de alimentos</div>
+      <div style="font-family:'Libre Caslon Text',serif;font-size:48px;line-height:1;color:#7799cc;margin:4px 0">100</div>
+      <div style="font-size:13px;color:var(--text-mid)">que podem ser produzidos</div>
+      <div style="font-size:10px;color:var(--text-light);margin-top:auto;padding-top:12px">20t composto &#215; 5t alimentos/t &middot; ref. EMBRAPA</div>
+    </div>
+
+  </div>
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">CO₂ evitado por resíduo</div>
+      <div class="chart-insight">Papelão é o maior contribuidor — estável em ~55 tCO₂e/mês, puxado pelo CD Cajamar. Reciclável nas lojas oscila entre 18–24t. Madeira RCC aparece pontualmente. Juntos representam 99% do CO₂ evitado.</div>
+      <div class="chart-inner" style="height:320px;position:relative"><canvas id="c_co2_line"></canvas></div>
+      <div style="display:flex;gap:20px;flex-wrap:wrap;margin-top:14px;font-size:12px;color:var(--text-mid)">
+        <span><span style="display:inline-block;width:12px;height:12px;border-radius:2px;background:#8AA5FF;vertical-align:middle;margin-right:5px"></span>Papelão</span>
+        <span><span style="display:inline-block;width:12px;height:12px;border-radius:2px;background:#FFBA86;vertical-align:middle;margin-right:5px"></span>Reciclável</span>
+        <span><span style="display:inline-block;width:12px;height:12px;border-radius:2px;background:#bacaff;vertical-align:middle;margin-right:5px"></span>Madeira RCC</span>
+      </div>
+      <div style="overflow-x:auto;border-radius:var(--radius-sm);border:1px solid rgba(0,0,0,0.06);margin-top:16px">
+        <table class="data-table" style="min-width:500px">
+          <thead><tr><th>Resíduo</th><th style="text-align:right;min-width:130px">Volume coletado</th><th style="text-align:right;min-width:120px">Fator tCO₂e/t</th><th style="text-align:right;min-width:130px">CO₂ evitado</th></tr></thead>
+          <tbody>
+            <tr><td style="font-weight:500"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#8AA5FF;margin-right:7px;vertical-align:middle"></span>Papelão</td><td style="text-align:right">278,1 t</td><td style="text-align:right;color:var(--text-mid)">1,348</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;font-weight:600">374,9 tCO₂e</td></tr>
+            <tr><td style="font-weight:500"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#FFBA86;margin-right:7px;vertical-align:middle"></span>Reciclável</td><td style="text-align:right">72,4 t</td><td style="text-align:right;color:var(--text-mid)">2,059</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;font-weight:600">149,2 tCO₂e</td></tr>
+            <tr><td style="font-weight:500"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#bacaff;margin-right:7px;vertical-align:middle"></span>Madeira RCC</td><td style="text-align:right">20,7 t</td><td style="text-align:right;color:var(--text-mid)">1,348</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;font-weight:600">27,9 tCO₂e</td></tr>
+            <tr><td style="font-weight:500"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#ddd;margin-right:7px;vertical-align:middle"></span>Vidro + Sucata</td><td style="text-align:right">2,3 t</td><td style="text-align:right;color:var(--text-mid)">—</td><td style="text-align:right;font-family:'Libre Caslon Text',serif;font-weight:600">1,4 tCO₂e</td></tr>
+            <tr style="font-weight:600;background:rgba(0,0,0,0.025)"><td>Total</td><td style="text-align:right">373,5 t</td><td style="text-align:right">—</td><td style="text-align:right;font-family:'Libre Caslon Text',serif">526 tCO₂e</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- POTENCIAL NÃO REALIZADO -->
+  <div class="sec-label">Potencial não realizado</div>
+  <div class="chart-row one">
+    <div class="chart-card">
+      <div class="chart-title">E se parte do Rejeito e Não Reciclável fosse Reciclável?</div>
+      <div class="chart-insight">393,6 toneladas foram para aterro ou coprocessamento. Melhoria na separação na origem poderia converter até 50% dessa fração em Reciclável — ampliando o CO₂ evitado em até 406 tCO₂e.</div>
+
+      <div style="margin-top:20px">
+        <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--text-light);margin-bottom:10px">Taxa de conversão — <span id="sim-pct-label" style="color:var(--orange-dark)">0%</span></div>
+        <style>
+          #sim-slider{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:2px;background:rgba(0,0,0,0.1);outline:none;cursor:pointer;}
+          #sim-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;background:#b35a00;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,0.2);cursor:pointer;transition:transform .15s;}
+          #sim-slider::-webkit-slider-thumb:hover{transform:scale(1.2);}
+          #sim-slider::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#b35a00;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,0.2);cursor:pointer;}
+        </style>
+        <input type="range" id="sim-slider" min="0" max="50" value="0" step="5">
+        <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-light);margin-top:6px">
+          <span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span><span>50%</span>
+        </div>
+      </div>
+
+      <div class="chart-inner" style="height:220px;position:relative;margin-top:20px">
+        <canvas id="c_sim_chart"></canvas>
+      </div>
+
+      <div style="display:flex;gap:20px;margin-top:14px;font-size:12px;color:var(--text-mid)">
+        <span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#8AA5FF;vertical-align:middle;margin-right:5px"></span>CO₂ evitado atual · 526 tCO₂e</span>
+        <span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#FFBA86;vertical-align:middle;margin-right:5px"></span>Potencial adicional · <span id="sim-add-label">0 tCO₂e</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTA METODOLOGICA -->
+  <div style="background:rgba(0,0,0,0.03);border-radius:var(--radius-sm);padding:16px 20px;margin-top:4px;font-size:11px;color:var(--text-light);line-height:1.8">
+    <strong style="color:var(--text-mid);font-size:12px">Nota metodológica</strong><br>
+    CO₂ evitado: Papelão e Madeira RCC (1,348 tCO₂e/t) e Reciclável (2,059 tCO₂e/t) conforme metodologia Planton e Eu Reciclo. Vidro (0,354 tCO₂e/t) e Sucata Metálica (1,759 tCO₂e/t) conforme WRAP. Rejeito e Não Reciclável não contabilizados como reciclagem.
+    Espaço em aterro: densidade de compactação 0,8 t/m³ (ABRELPE, 2023). Adubo: taxa de conversão de 30% do peso úmido (EMBRAPA, 2020). Energia: poder calorífico médio de 2.500 kcal/kg para RSU em coprocessamento (ABCP).
+  </div>
+
+</div>
+
+<div id="screen-insights" class="screen">
+  <div class="screen-header">
+    <h1>Insights</h1>
+    <p>Padrões identificados · Dez/2025 – Jun/2026 · 115 lojas ativas + 1 CD</p>
+  </div>
+
+  <div class="insight-black">
+    <div class="tag">● O que 7 meses de dados revelam</div>
+    <div class="headline">A rede cresceu 75%.<br>A frequência de coleta ainda não aprendeu o ritmo.</div>
+    <div class="body">Em 7 meses, a Musa rastreou 24.335 coletas em 115 lojas OXXO — com MTR, receptor e destinação documentados. A rede mais que dobrou de cobertura. Mas o principal problema não é operacional: 83% das falhas acontecem porque o resíduo simplesmente não está lá quando o caminhão chega. O dado existe. A calibração, ainda não.</div>
+  </div>
+
+  <div class="sec-label orange">● O que os dados revelam</div>
+  <div class="insight-cards">
+    <div class="insight-card">
+      <div class="insight-num">01</div>
+      <div>
+        <div class="insight-title">A taxa de sucesso é 96,8% — quando o resíduo está disponível</div>
+        <div class="insight-body">A operação de coleta em si funciona. De cada 100 tentativas em que o resíduo estava disponível, 96,8 foram realizadas com sucesso. O problema não é o transportador, não é a logística, não é a Musa. É a frequência de coleta programada acima do ritmo real de geração de cada loja. Bakery tem 393 visitas sem resíduo em 7 meses — quase 2 por dia.</div>
+      </div>
+    </div>
+    <div class="insight-card">
+      <div class="insight-num">02</div>
+      <div>
+        <div class="insight-title">O destino do Rejeito está piorando — mesmo volume, menos coprocessamento</div>
+        <div class="insight-body">Rejeito e Não Reciclável são o mesmo material físico. A diferença é o receptor: Rejeito vai para coprocessamento em cimenteiras; Não Reciclável, para aterro. A partir de Abril, a curva inverteu — menos coprocessamento, mais aterro. O volume não mudou. O que mudou foi para onde está indo. Isso tem custo ambiental e provavelmente custo financeiro.</div>
+      </div>
+    </div>
+    <div class="insight-card">
+      <div class="insight-num">03</div>
+      <div>
+        <div class="insight-title">O CD Cajamar é 41% do peso — e opera com 89% de taxa de sucesso</div>
+        <div class="insight-body">Uma única unidade concentra 341 das 835 toneladas coletadas. O CD tem ritmo previsível, volume alto e frequência bem calibrada — por isso a taxa de sucesso é 15 pontos acima da média da rede. O CD é o modelo. A pergunta é: o que ele faz diferente que as lojas ainda não fazem?</div>
+      </div>
+    </div>
+    <div class="insight-card">
+      <div class="insight-num">04</div>
+      <div>
+        <div class="insight-title">Fevereiro foi o pico de lojas — mas não de coletas. Carnaval distorce a leitura</div>
+        <div class="insight-body">Em Fevereiro, 95 lojas foram ativadas — o maior número do período. Mas as coletas caíram para o menor valor (3.374). Carnaval reduziu a operação enquanto o cadastro crescia. O resultado foi uma queda artificial na frequência média por loja que se normalizou em Março. Junho repete o crescimento de cobertura — mas sem o carnaval para distorcer.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-label orange">● Ações prioritárias</div>
+  <div class="insight-cards">
+    <div class="insight-card">
+      <div class="insight-num">01</div>
+      <div>
+        <div class="insight-title">Recalibrar a frequência de coleta loja a loja — começando pelas 10 piores</div>
+        <div class="insight-body">Bakery (8,8%), Nex Pompeia (25%), Pompeia Bastos (30%) e Isabento (42%) têm frequência de coleta completamente fora do ritmo de geração. Reduzir a frequência nessas lojas não piora o serviço — melhora a taxa de sucesso, reduz custo operacional e libera capacidade para lojas que precisam de mais coletas.</div>
+      </div>
+    </div>
+    <div class="insight-card">
+      <div class="insight-num">02</div>
+      <div>
+        <div class="insight-title">Investigar a mudança de receptor do Rejeito a partir de Abril</div>
+        <div class="insight-body">O cruzamento entre Rejeito e Não Reciclável mostra uma mudança de destino a partir de Abril que não está explicada pelos dados disponíveis. Foi uma troca de receptor? Uma reclassificação de resíduo? Uma mudança contratual? Identificar a causa é urgente — porque o aterro custa mais e prejudica os indicadores de impacto ambiental do OXXO.</div>
+      </div>
+    </div>
+    <div class="insight-card">
+      <div class="insight-num">03</div>
+      <div>
+        <div class="insight-title">Usar o modelo do CD como referência para onboarding de novas lojas</div>
+        <div class="insight-body">89% de taxa de sucesso no CD não é acidente — é frequência calibrada para o volume real. Cada nova loja ativada deveria entrar com uma frequência inicial conservadora, baseada no perfil de lojas similares já operantes, e aumentar conforme o histórico de geração se consolida. Hoje, o padrão parece ser o inverso.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-label orange">● Para avançar juntos</div>
+  <div class="insight-cards">
+    <div class="insight-card">
+      <div class="insight-num">01</div>
+      <div>
+        <div class="insight-title">Dados de vendas e fluxo de clientes por loja — o resíduo segue o movimento</div>
+        <div class="insight-body">Lojas de conveniência têm padrão de descarte diretamente ligado ao fluxo de clientes e mix de produtos perecíveis. Com dados de vendas por loja, conseguimos construir um modelo preditivo de geração — e propor uma frequência de coleta dinâmica que se ajusta ao calendário da loja. Menos visitas desnecessárias. Mais coletas certas.</div>
+      </div>
+    </div>
+    <div class="insight-card">
+      <div class="insight-num">02</div>
+      <div>
+        <div class="insight-title">Classificação de formato por loja — conveniência urbana vs ponto de passagem</div>
+        <div class="insight-body">O banco não tem campo de tipo de loja, mas o comportamento dos dados sugere perfis muito diferentes. Uma loja em corredor de metrô gera resíduo no pico da manhã. Uma loja de bairro, ao longo do dia. Com essa classificação, segmentamos o calendário de coleta por perfil — não por CEP.</div>
+      </div>
+    </div>
+    <div class="insight-card">
+      <div class="insight-num">03</div>
+      <div>
+        <div class="insight-title">Histórico de receptor do Rejeito — para rastrear a mudança de Abril</div>
+        <div class="insight-body">Para entender o que mudou no destino do Rejeito, precisamos do histórico de receptor por coleta antes de Abril. Se a mudança foi de receptor, o contrato precisa ser revisado. Se foi reclassificação, o processo de triagem na loja precisa ser ajustado. Sem esse dado, o problema continuará invisível nos próximos relatórios.</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const MENSAL_LABELS  = ['Dez/25','Jan/26','Fev/26','Mar/26','Abr/26','Mai/26','Jun/26*'];
+const MENSAL_COLETAS = [3852, 3834, 3374, 3613, 3259, 3078, 3325];
+const MENSAL_LOJAS   = [66, 67, 95, 71, 74, 77, 115];
+
+const TOP10 = [
+  {nome:'Engenheiro',       coletas:654},
+  {nome:'Alameda',          coletas:636},
+  {nome:'Festa Arapanes',   coletas:616},
+  {nome:'Capitão Macedo',   coletas:590},
+  {nome:'Princesa Isabel',  coletas:590},
+  {nome:'Bage',             coletas:586},
+  {nome:'Sobrinho',         coletas:575},
+  {nome:'Dumas',            coletas:570},
+  {nome:'Caramujo',         coletas:556},
+  {nome:'Martiniano You Jr',coletas:555},
+];
+
+const BOTTOM10 = [
+  {nome:'Ministro Azevedo', coletas:2},
+  {nome:'Azevedo Leitão',   coletas:1},
+  {nome:'Caraíbas',         coletas:1},
+  {nome:'Dom José',         coletas:1},
+  {nome:'Masé',             coletas:1},
+  {nome:'Mestiço',          coletas:1},
+  {nome:'Palmeiras 150',    coletas:1},
+  {nome:'Pedrocardi',       coletas:1},
+  {nome:'Riqueza',          coletas:1},
+  {nome:'Artur do Prado',   coletas:1},
+];
+
+const FALHAS_MOTIVOS = [
+  {motivo:'Resíduo não encontrado', total:6875, pct:83.1, color:'#FFBA86'},
+  {motivo:'Estabelecimento fechado', total:594, pct:7.2, color:'#bacaff'},
+  {motivo:'Sem vaga para caminhão', total:248, pct:3.0, color:'#8AA5FF'},
+  {motivo:'Coleta não autorizada',  total:197, pct:2.4, color:'#db9865'},
+  {motivo:'Capacidade excedida',    total:171, pct:2.1, color:'#ddd'},
+  {motivo:'Outros',                 total:187, pct:2.3, color:'#eee'},
+];
+
+const DEST_DATA = [
+  {name:'Reciclagem',      tons:373.6, color:'#8AA5FF', sub:'Recicl\u00e1vel \u00b7 Papel\u00e3o \u00b7 Vidro \u00b7 Sucata \u00b7 Madeira RCC'},
+  {name:'Aterro',          tons:261.7, color:'#c6c6c6', sub:'N\u00e3o Recicl\u00e1vel \u00b7 Madeira RSU'},
+  {name:'Coprocessamento', tons:131.9, color:'#db9865', sub:'Rejeito'},
+  {name:'Compostagem',     tons:67.3,  color:'#FFBA86', sub:'Org\u00e2nico'},
+  {name:'Tratamento de Efluentes',      tons:1.0,   color:'#bacaff', sub:'Efluente'},
+];
+
+function buildOxxoTreemap(){
+  var container=document.getElementById('oxxo-treemap');
+  if(!container)return;
+  var W=container.clientWidth-20;
+  if(W<=0){setTimeout(buildOxxoTreemap,100);return;}
+  var totalTons=DEST_DATA.reduce(function(s,d){return s+d.tons;},0);
+  var big=DEST_DATA.slice(0,2);
+  var small=DEST_DATA.slice(2);
+  var gap=8, topH=220, botH=90;
+  container.style.height=(topH+gap+botH)+'px';
+  container.innerHTML='';
+
+  var bigTotal=big.reduce(function(s,d){return s+d.tons;},0);
+  var x=0;
+  big.forEach(function(d){
+    var pct=(d.tons/totalTons*100).toFixed(1);
+    var w=Math.round((d.tons/bigTotal)*(W-gap));
+    var div=document.createElement('div');
+    div.style.cssText='position:absolute;left:'+x+'px;top:0;width:'+w+'px;height:'+topH+'px;background:'+d.color+';border-radius:12px;overflow:hidden;transition:filter .15s;cursor:default;';
+    div.onmouseenter=function(){div.style.filter='brightness(1.08)';};
+    div.onmouseleave=function(){div.style.filter='';};
+    div.innerHTML='<div style="position:absolute;bottom:14px;left:16px;right:16px;"><div style="font-family:Inter,sans-serif;font-size:14px;font-weight:700;color:#fff;margin-bottom:3px">'+d.name+'</div><div style="font-family:\'Libre Caslon Text\',serif;font-size:18px;color:rgba(255,255,255,0.95)">'+d.tons.toLocaleString('pt-BR',{minimumFractionDigits:1})+'t \u00b7 '+pct+'%</div><div style="font-family:Inter,sans-serif;font-size:10px;color:rgba(255,255,255,0.65);margin-top:5px">'+d.sub+'</div></div>';
+    container.appendChild(div);
+    x+=w+gap;
+  });
+
+  var smallW=Math.floor((W-gap*2)/3);
+  small.forEach(function(d,i){
+    var pct=(d.tons/totalTons*100).toFixed(1);
+    var bx=i*(smallW+gap);
+    var div=document.createElement('div');
+    div.style.cssText='position:absolute;left:'+bx+'px;top:'+(topH+gap)+'px;width:'+smallW+'px;height:'+botH+'px;background:'+d.color+';border-radius:12px;overflow:hidden;transition:filter .15s;cursor:default;display:flex;align-items:flex-end;';
+    div.onmouseenter=function(){div.style.filter='brightness(1.08)';};
+    div.onmouseleave=function(){div.style.filter='';};
+    div.innerHTML='<div style="padding:0 14px 12px;"><div style="font-family:Inter,sans-serif;font-size:12px;font-weight:700;color:#fff;margin-bottom:2px">'+d.name+'</div><div style="font-family:\'Libre Caslon Text\',serif;font-size:13px;color:rgba(255,255,255,0.9)">'+d.tons.toLocaleString('pt-BR',{minimumFractionDigits:1})+'t \u00b7 '+pct+'%</div></div>';
+    container.appendChild(div);
+  });
+}
+
+const SAZO_MESES = ['Dez/25','Jan/26','Fev/26','Mar/26','Abr/26','Mai/26','Jun/26*'];
+const SAZO_RESIDUOS = ['Reciclavel','Rejeito','NaoReciclavel','Organico','Papelao'];
+const SAZO_LABELS   = {Reciclavel:'Reciclável',Rejeito:'Rejeito',NaoReciclavel:'Não Reciclável',Organico:'Orgânico',Papelao:'Papelão'};
+const SAZO_DATA = {
+  Reciclavel:     [916, 891, 776, 917, 907, 902, 1005],
+  Rejeito:        [901, 898, 837, 869, 611, 549,  502],
+  NaoReciclavel:  [504, 553, 514, 531, 801, 879, 1073],
+  Organico:       [787, 787, 678, 720, 520, 423,  409],
+  Papelao:        [733, 698, 562, 575, 410, 316,  326],
+};
+const SAZO_COLORS = {
+  Reciclavel:    '#8AA5FF',
+  Rejeito:       '#db9865',
+  NaoReciclavel: '#FFBA86',
+  Organico:      '#bacaff',
+  Papelao:       '#c6c6c6',
+};
+
+function buildCo2Line(){
+  var el=document.getElementById('c_co2_line');
+  if(!el)return;
+  var ex=Chart.getChart(el);if(ex)ex.destroy();
+  new Chart(el,{
+    type:'line',
+    data:{
+      labels:['Dez/25','Jan/26','Fev/26','Mar/26','Abr/26','Mai/26','Jun/26*'],
+      datasets:[
+        {label:'Papel\u00e3o',    data:[53.7,54.0,55.5,55.6,56.5,56.7,43.0],
+          borderColor:'#8AA5FF',backgroundColor:'rgba(138,165,255,0.08)',fill:true,
+          borderWidth:2.5,tension:0.3,pointBackgroundColor:'#8AA5FF',pointRadius:4,pointBorderColor:'#fff',pointBorderWidth:2},
+        {label:'Recicl\u00e1vel', data:[22.0,18.4,19.4,24.0,22.3,24.1,18.9],
+          borderColor:'#FFBA86',backgroundColor:'transparent',
+          borderWidth:2,tension:0.3,pointBackgroundColor:'#FFBA86',pointRadius:4,pointBorderColor:'#fff',pointBorderWidth:2},
+        {label:'Madeira RCC',     data:[12.1, 2.8, 8.1, 0.0, 4.9, 0.0, 0.0],
+          borderColor:'#bacaff',backgroundColor:'transparent',borderDash:[4,3],
+          borderWidth:1.5,tension:0.3,pointBackgroundColor:'#bacaff',pointRadius:3,pointBorderColor:'#fff',pointBorderWidth:1.5},
+      ]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{mode:'index',intersect:false,callbacks:{label:function(ctx){return ' '+ctx.dataset.label+': '+ctx.parsed.y.toFixed(1)+' tCO\u2082e';}}}
+      },
+      scales:{
+        x:{grid:{display:false},border:{display:false},ticks:{color:'#999'}},
+        y:{beginAtZero:true,grid:{color:'rgba(0,0,0,0.05)'},border:{display:false},
+          ticks:{color:'#999',callback:function(v){return v+' t';}}}
+      }
+    }
+  });
+}
+
+
+const CD_MENSAL = {
+  labels:  ['Dez/25','Jan/26','Fev/26','Mar/26','Abr/26','Mai/26','Jun/26*'],
+  coletas: [41, 36, 48, 42, 53, 46, 44],
+  taxa:    [93.2, 85.7, 87.3, 80.8, 96.4, 85.2, 95.7],
+};
+
+function buildCdMensal(){
+  const el=document.getElementById('c_cd_mensal');
+  if(!el)return;
+  const ex=Chart.getChart(el);if(ex)ex.destroy();
+  new Chart(el,{
+    data:{
+      labels:CD_MENSAL.labels,
+      datasets:[
+        {type:'bar',label:'Coletas realizadas',data:CD_MENSAL.coletas,
+          backgroundColor:'#8AA5FF',borderRadius:6,yAxisID:'y',order:2},
+        {type:'line',label:'Taxa de sucesso',data:CD_MENSAL.taxa,
+          borderColor:'#b35a00',backgroundColor:'rgba(255,186,134,0.15)',fill:true,
+          borderWidth:2.5,tension:0.3,
+          pointBackgroundColor:'#b35a00',pointRadius:4,pointBorderColor:'#fff',pointBorderWidth:2,
+          yAxisID:'y2',order:1},
+      ]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{mode:'index',intersect:false,callbacks:{
+          label:function(ctx){
+            if(ctx.dataset.type==='bar') return ' Coletas: '+ctx.parsed.y;
+            return ' Taxa de sucesso: '+ctx.parsed.y+'%';
+          }
+        }}
+      },
+      scales:{
+        x:{grid:{display:false},border:{display:false},ticks:{color:'#999'}},
+        y:{beginAtZero:false,min:20,grid:{color:'rgba(0,0,0,0.05)'},border:{display:false},
+          ticks:{color:'#999'}},
+        y2:{position:'right',min:50,max:100,grid:{display:false},border:{display:false},
+          ticks:{color:'#b35a00',stepSize:25,callback:function(v){return v+'%';}}}
+      }
+    }
+  });
+}
+
+const DOW_DATA = {
+  labels:   ['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'],
+  coletas:  [28, 4541, 4094, 4254, 3859, 4441, 3141],
+  taxa:     [56.0, 77.7, 75.6, 73.4, 76.8, 74.8, 69.0],
+};
+
+const TURNO_DATA = {
+  labels:  ['Noite\n(18h–23h)','Madrugada\n(23h–6h)','Tarde\n(12h–18h)','Manh\u00e3\n(6h–12h)'],
+  coletas: [9223, 7312, 5488, 1927],
+  pct:     [38.5, 30.5, 22.9, 8.0],
+  colors:  ['#8AA5FF','#b35a00','#FFBA86','#bacaff'],
+};
+
+function buildDow(){
+  var el=document.getElementById('c_dow');
+  if(!el)return;
+  var ex=Chart.getChart(el);if(ex)ex.destroy();
+  new Chart(el,{
+    data:{
+      labels:DOW_DATA.labels,
+      datasets:[
+        {type:'bar',label:'Coletas',data:DOW_DATA.coletas,
+          backgroundColor:DOW_DATA.labels.map(function(l){return l==='Dom'||l==='Sáb'?'rgba(255,186,134,0.4)':'#FFBA86';}),
+          borderRadius:6,yAxisID:'y',order:2},
+        {type:'line',label:'Taxa de sucesso',data:DOW_DATA.taxa,
+          borderColor:'#5577dd',backgroundColor:'rgba(85,119,221,0.08)',fill:true,
+          borderWidth:2.5,tension:0.3,
+          pointBackgroundColor:'#5577dd',pointRadius:4,pointBorderColor:'#fff',pointBorderWidth:2,
+          yAxisID:'y2',order:1},
+      ]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{mode:'index',intersect:false,callbacks:{
+          label:function(ctx){
+            if(ctx.dataset.type==='bar') return ' Coletas: '+ctx.parsed.y.toLocaleString('pt-BR');
+            return ' Taxa de sucesso: '+ctx.parsed.y+'%';
+          }
+        }}
+      },
+      scales:{
+        x:{grid:{display:false},border:{display:false},ticks:{color:'#999'}},
+        y:{beginAtZero:false,min:2500,grid:{color:'rgba(0,0,0,0.05)'},border:{display:false},
+          ticks:{color:'#999',callback:function(v){return v.toLocaleString('pt-BR');}}},
+        y2:{position:'right',min:50,max:90,grid:{display:false},border:{display:false},
+          ticks:{color:'#5577dd',stepSize:10,callback:function(v){return v+'%';}}}
+      }
+    }
+  });
+}
+
+function buildTurnoHeatmap(){
+  var el=document.getElementById('turno-heatmap');
+  if(!el)return;
+
+  var meses=['Dez/25','Jan/26','Fev/26','Mar/26','Abr/26','Mai/26','Jun/26*'];
+  var rows={
+    'Madrugada (23h\u20136h)': [111,  207,  294, 3228,   69, 2964,  439],
+    'Noite (18h\u201323h)':    [501, 3247, 3021,  374, 1952,   28,  100],
+    'Tarde (12h\u201318h)':    [1240,  363,   49,   11, 1229,   86, 2510],
+    'Manh\u00e3 (6h\u201312h)':[1603,    6,   10,    0,    9,    0,  299],
+  };
+
+  var allVals=Object.values(rows).reduce(function(a,b){return a.concat(b);},[]);
+  var maxVal=Math.max.apply(null,allVals);
+  var labelW=200;
+  var cellH=60;
+
+  function getColor(val){
+    if(val===0)return'#F5F5F5';
+    var t=Math.pow(val/maxVal,0.45);
+    if(t<0.4){
+      var s=t/0.4;
+      var r=Math.round(224-(224-138)*s),g=Math.round(232-(232-165)*s),b=255;
+      return'rgb('+r+','+g+','+b+')';
+    }else{
+      var s2=(t-0.4)/0.6;
+      var stops=[[255,229,210],[255,215,185],[255,201,159],[255,186,134],[219,152,101]];
+      var idx=Math.min(Math.floor(s2*(stops.length-1)),stops.length-2);
+      var frac=s2*(stops.length-1)-idx;
+      var c0=stops[idx],c1=stops[idx+1];
+      return'rgb('+Math.round(c0[0]+(c1[0]-c0[0])*frac)+','+Math.round(c0[1]+(c1[1]-c0[1])*frac)+','+Math.round(c0[2]+(c1[2]-c0[2])*frac)+')';
+    }
+  }
+  function textColor(val){return Math.pow(val/maxVal,0.45)>0.75?'#fff':'#222';}
+
+  // Month header
+  var monthHtml='<div style="display:table;width:100%;table-layout:fixed;font-size:11px;color:#888;font-family:Inter,sans-serif;padding:4px 0"><div style="display:table-row"><div style="display:table-cell;width:'+labelW+'px"></div>';
+  meses.forEach(function(m){monthHtml+='<div style="display:table-cell;text-align:center">'+m+'</div>';});
+  monthHtml+='</div></div>';
+
+  var html='<table style="width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed"><tbody>';
+  Object.keys(rows).forEach(function(res){
+    var vals=rows[res];
+    html+='<tr onmouseover="this.style.background=\'rgba(0,0,0,0.025)\'" onmouseout="this.style.background=\'\'"><td style="padding:8px;font-size:12px;font-weight:500;color:#222;white-space:nowrap;width:'+labelW+'px">'+res+'</td>';
+    vals.forEach(function(val){
+      var bg=getColor(val);
+      var tc=textColor(val);
+      var display=val===0?'&mdash;':val.toLocaleString('pt-BR');
+      html+='<td style="padding:4px 3px;text-align:center;height:'+cellH+'px"><div style="background:'+bg+';color:'+tc+';border-radius:4px;padding:4px 2px;font-size:11px;height:100%;display:flex;align-items:center;justify-content:center;cursor:default;transition:transform .15s,box-shadow .15s" onmouseover="this.style.transform=\'scale(1.08)\';this.style.boxShadow=\'0 3px 8px rgba(0,0,0,0.18)\';this.style.zIndex=\'10\'" onmouseout="this.style.transform=\'\';this.style.boxShadow=\'\';this.style.zIndex=\'\'">'+display+'</div></td>';
+    });
+    html+='</tr>';
+  });
+  html+='</tbody></table>';
+
+  el.innerHTML=monthHtml+html;
+}
+
+
+const EF_MENSAL = {
+  labels:  ['Dez/25','Jan/26','Fev/26','Mar/26','Abr/26','Mai/26','Jun/26*'],
+  wnf:     [74.2, 81.3, 84.5, 72.7, 88.0, 92.6, 89.4],
+  closed:  [7.1,  9.5,  8.6,  12.8, 4.4,  2.8,  5.2],
+};
+
+function buildEfMensal(){
+  const el=document.getElementById('c_ef_mensal');
+  if(!el)return;
+  const ex=Chart.getChart(el);if(ex)ex.destroy();
+  new Chart(el,{
+    data:{
+      labels:EF_MENSAL.labels,
+      datasets:[
+        {type:'bar',label:'Taxa de sucesso',data:EF_MENSAL.sucesso,
+          backgroundColor:'#FFBA86',borderRadius:6,yAxisID:'y',order:2},
+        {type:'line',label:'Res\u00edduo n\u00e3o encontrado (% falhas)',data:EF_MENSAL.wnf,
+          borderColor:'#b35a00',backgroundColor:'transparent',
+          borderWidth:2.5,tension:0.3,
+          pointBackgroundColor:'#b35a00',pointRadius:4,pointBorderColor:'#fff',pointBorderWidth:2,
+          yAxisID:'y2',order:1},
+        {type:'line',label:'Estabelecimento fechado (% falhas)',data:EF_MENSAL.closed,
+          borderColor:'#bacaff',backgroundColor:'transparent',
+          borderWidth:2,tension:0.3,borderDash:[4,3],
+          pointBackgroundColor:'#bacaff',pointRadius:4,pointBorderColor:'#fff',pointBorderWidth:2,
+          yAxisID:'y2',order:1},
+      ]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{mode:'index',intersect:false,callbacks:{
+          label:ctx=>{
+            if(ctx.dataset.type==='bar') return ' '+ctx.dataset.label+': '+ctx.parsed.y+'%';
+            return ' '+ctx.dataset.label+': '+ctx.parsed.y+'%';
+          }
+        }}
+      },
+      scales:{
+        x:{grid:{display:false},border:{display:false},ticks:{color:'#999'}},
+        y:{min:50,max:100,grid:{color:'rgba(0,0,0,0.05)'},border:{display:false},
+          ticks:{color:'#999',callback:function(v){return v+'%';}}},
+        y2:{position:'right',min:0,max:100,grid:{display:false},border:{display:false},
+          ticks:{color:'#b35a00',stepSize:25,callback:function(v){return v+'%';}}}
+      }
+    }
+  });
+}
+
+
+const EF_TOP10 = [
+  {nome:'Adega',           taxa:100.0, realizadas:176, wnf:0},
+  {nome:'Alfredo Pujol',   taxa:100.0, realizadas:172, wnf:0},
+  {nome:'Itaverava',       taxa:100.0, realizadas:90,  wnf:0},
+  {nome:'UNG',             taxa:100.0, realizadas:90,  wnf:0},
+  {nome:'Rota Celeste',    taxa:100.0, realizadas:89,  wnf:0},
+  {nome:'Cacique',         taxa:100.0, realizadas:22,  wnf:0},
+  {nome:'Comend. Muller',  taxa:100.0, realizadas:18,  wnf:0},
+  {nome:'Branco Cast',     taxa:100.0, realizadas:13,  wnf:0},
+  {nome:'Maria Tognini',   taxa:100.0, realizadas:12,  wnf:0},
+  {nome:'Mauricio Cardoso',taxa:100.0, realizadas:10,  wnf:0},
+];
+
+const EF_BOTTOM10 = [
+  {nome:'Bramo',              taxa:54.5, realizadas:6,   wnf:5},
+  {nome:'Guilhermina',        taxa:53.8, realizadas:7,   wnf:6},
+  {nome:'Carcow',             taxa:50.0, realizadas:6,   wnf:6},
+  {nome:'Canto do Forte',     taxa:50.0, realizadas:5,   wnf:5},
+  {nome:'Estacao Higienopolis',taxa:42.9, realizadas:6,   wnf:8},
+  {nome:'Sao Francisco',      taxa:49.3, realizadas:189, wnf:194},
+  {nome:'Isabento',           taxa:42.1, realizadas:307, wnf:423},
+  {nome:'Pompeia Bastos',     taxa:30.0, realizadas:6,   wnf:14},
+  {nome:'Nex Pompeia',        taxa:25.0, realizadas:5,   wnf:15},
+  {nome:'Bakery',             taxa:8.8,  realizadas:38,  wnf:393},
+];
+
+function buildEfFalhasChart(){
+  const el=document.getElementById('ef-falhas-chart');
+  if(!el)return;
+  el.innerHTML=FALHAS_MOTIVOS.map(f=>`
+    <div class="falha-row" style="cursor:default;border-radius:8px;padding:12px 8px;margin:-4px -8px;transition:background .15s;" onmouseover="this.style.background='rgba(0,0,0,0.02)'" onmouseout="this.style.background='transparent'">
+      <div style="width:10px;height:10px;border-radius:2px;background:${f.color};flex-shrink:0"></div>
+      <div style="flex:1;min-width:0">
+        <div style="font-size:12px;font-weight:500;margin-bottom:5px">${f.motivo}</div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:${Math.round(f.pct/83.1*100)}%;background:${f.color}"></div></div>
+        </div>
+      </div>
+      <div style="text-align:right;flex-shrink:0;min-width:70px">
+        <div style="font-family:'Libre Caslon Text',serif;font-size:14px">${f.total.toLocaleString('pt-BR')}</div>
+        <div style="font-size:11px;color:var(--text-light)">${f.pct}%</div>
+      </div>
+    </div>`).join('');
+}
+
+function buildEfFalhasMes(){
+  const el=document.getElementById('c_ef_falhas_mes');
+  if(!el)return;
+  const ex=Chart.getChart(el);if(ex)ex.destroy();
+  new Chart(el,{
+    type:'bar',
+    data:{
+      labels:FALHAS_MES.labels,
+      datasets:[
+        {label:'Res\u00edduo n\u00e3o encontrado',data:FALHAS_MES.wnf,backgroundColor:'#FFBA86',borderRadius:4,stack:'s'},
+        {label:'Outros motivos',data:FALHAS_MES.total.map((t,i)=>t-FALHAS_MES.wnf[i]),backgroundColor:'#e8e8e8',borderRadius:4,stack:'s'},
+      ]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{mode:'index',intersect:false}
+      },
+      scales:{
+        x:{grid:{display:false},border:{display:false},ticks:{color:'#999'}},
+        y:{beginAtZero:true,grid:{color:'rgba(0,0,0,0.05)'},border:{display:false},ticks:{color:'#999'}}
+      }
+    }
+  });
+}
+
+function buildEfTop10(){
+  const el=document.getElementById('ef-top10');
+  if(!el)return;
+  el.innerHTML=EF_TOP10.map((l,i)=>`
+    <div style="display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid rgba(0,0,0,0.04)">
+      <span style="font-size:11px;font-weight:600;color:var(--orange-dark);width:18px;flex-shrink:0;text-align:right">${i+1}</span>
+      <div style="flex:1;min-width:0">
+        <div style="font-size:12px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${l.nome}</div>
+        <div style="display:flex;align-items:center;gap:6px;margin-top:4px">
+          <div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:${l.taxa}%;background:#FFBA86"></div></div>
+        </div>
+      </div>
+      <div style="text-align:right;flex-shrink:0">
+        <div style="font-family:'Libre Caslon Text',serif;font-size:15px;color:var(--orange-dark)">${l.taxa}%</div>
+        <div style="font-size:10px;color:var(--text-light)">${l.realizadas} coletas</div>
+      </div>
+    </div>`).join('');
+}
+
+function buildEfBottom10(){
+  const el=document.getElementById('ef-bottom10');
+  if(!el)return;
+  const sorted=[...EF_BOTTOM10].sort((a,b)=>a.taxa-b.taxa);
+  el.innerHTML=sorted.map((l,i)=>`
+    <div style="display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid rgba(0,0,0,0.04)">
+      <span style="font-size:11px;font-weight:600;color:#ccc;width:18px;flex-shrink:0;text-align:right">${i+1}</span>
+      <div style="flex:1;min-width:0">
+        <div style="font-size:12px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--text-mid)">${l.nome}</div>
+        <div style="display:flex;align-items:center;gap:6px;margin-top:4px">
+          <div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:${l.taxa}%;background:#e0e0e0"></div></div>
+        </div>
+      </div>
+      <div style="text-align:right;flex-shrink:0">
+        <div style="font-family:'Libre Caslon Text',serif;font-size:15px;color:#aaa">${l.taxa}%</div>
+        <div style="font-size:10px;color:var(--text-light)">${l.realizadas} col · ${l.wnf} s/ res.</div>
+      </div>
+    </div>`).join('');
+}
+
+
+function buildSazo(){
+  const el=document.getElementById('c_sazo');
+  if(!el)return;
+  const ex=Chart.getChart(el);if(ex)ex.destroy();
+  new Chart(el,{
+    type:'line',
+    data:{
+      labels:SAZO_MESES,
+      datasets:SAZO_RESIDUOS.map(key=>({
+        label:SAZO_LABELS[key],
+        data:SAZO_DATA[key],
+        borderColor:SAZO_COLORS[key],
+        backgroundColor:'transparent',
+        pointBackgroundColor:SAZO_COLORS[key],
+        pointBorderColor:'#fff',
+        pointBorderWidth:2,
+        pointRadius:4,
+        pointHoverRadius:6,
+        borderWidth:2.5,
+        tension:0.35,
+      }))
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{
+          backgroundColor:'#fff',borderColor:'rgba(0,0,0,0.08)',borderWidth:1,
+          titleColor:'#222',bodyColor:'#666',padding:10,
+          callbacks:{label:ctx=>' '+ctx.dataset.label+': '+ctx.parsed.y.toLocaleString('pt-BR')+' coletas'}
+        }
+      },
+      scales:{
+        x:{grid:{display:false},border:{display:false},ticks:{color:'#999'}},
+        y:{beginAtZero:false,grid:{color:'rgba(0,0,0,0.05)'},border:{display:false},ticks:{color:'#999',callback:function(v){return v.toLocaleString('pt-BR');}}}
+      }
+    }
+  });
+  var leg=document.getElementById('sazo-legend');
+  if(leg){
+    var html='';
+    for(var ki=0;ki<SAZO_RESIDUOS.length;ki++){
+      var k=SAZO_RESIDUOS[ki];
+      html+='<span style="display:flex;align-items:center;gap:6px">';
+      html+='<span style="display:inline-block;width:12px;height:12px;border-radius:2px;background:'+SAZO_COLORS[k]+'"></span>';
+      html+=SAZO_LABELS[k]+'</span>';
+    }
+    leg.innerHTML=html;
+  }
+}
+
+
+const FALHAS_MES = {
+  labels: ['Dez/25','Jan/26','Fev/26','Mar/26','Abr/26','Mai/26','Jun/26*'],
+  total:  [1217, 964, 1273, 1270, 1586, 1205, 757],
+  wnf:    [903,  784, 1069, 923,  1396, 1116, 605],
+};
+
+function buildMensal(){
+  const el=document.getElementById('c_mensal');
+  if(!el)return;
+  const ex=Chart.getChart(el);if(ex)ex.destroy();
+  new Chart(el,{
+    data:{
+      labels:MENSAL_LABELS,
+      datasets:[
+        {type:'bar',label:'Coletas realizadas',data:MENSAL_COLETAS,
+          backgroundColor:MENSAL_LABELS.map((_,i)=>i===6?'rgba(255,186,134,0.5)':'#FFBA86'),
+          borderRadius:6,yAxisID:'y',order:2},
+        {type:'line',label:'Lojas ativas',data:MENSAL_LOJAS,
+          borderColor:'#5577dd',
+          backgroundColor:'rgba(85,119,221,0.08)',
+          fill:true,
+          borderWidth:2.5,
+          tension:0.3,pointBackgroundColor:'#5577dd',pointRadius:4,
+          pointBorderColor:'#fff',pointBorderWidth:2,yAxisID:'y2',order:1}
+      ]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{mode:'index',intersect:false,callbacks:{
+          label:ctx=>ctx.dataset.label==='Lojas ativas'
+            ?` ${ctx.dataset.label}: ${ctx.parsed.y} lojas`
+            :` ${ctx.dataset.label}: ${ctx.parsed.y.toLocaleString('pt-BR')}`
+        }}
+      },
+      scales:{
+        x:{grid:{display:false},border:{display:false},ticks:{color:'#999'}},
+        y:{beginAtZero:false,min:2800,grid:{color:'rgba(0,0,0,0.05)'},border:{display:false},
+          ticks:{color:'#999',callback:v=>v.toLocaleString('pt-BR')}},
+        y2:{position:'right',min:0,max:150,
+          grid:{display:false},border:{display:false},
+          ticks:{color:'#5577dd',stepSize:30,callback:v=>[0,30,60,90,120,150].includes(v)?v+' lojas':''}}
+      }
+    }
+  });
+}
+
+function buildDonut(){
+  const el=document.getElementById('c_donut');
+  if(!el)return;
+  const ex=Chart.getChart(el);if(ex)ex.destroy();
+  new Chart(el,{
+    type:'doughnut',
+    data:{
+      labels:['Valorizado','Não valorizado'],
+      datasets:[{data:[353,482],backgroundColor:['#FFBA86','#e8e8e8'],borderWidth:0,hoverOffset:4}]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      cutout:'68%',
+      plugins:{
+        legend:{display:false},
+        tooltip:{callbacks:{label:ctx=>` ${ctx.label}: ${ctx.parsed} t`}}
+      }
+    }
+  });
+}
+
+function buildTop10(){
+  const el=document.getElementById('top10-table');
+  if(!el)return;
+  const max=TOP10[0].coletas;
+  el.innerHTML=TOP10.map((l,i)=>`
+    <div style="display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid rgba(0,0,0,0.04)">
+      <span style="font-size:11px;font-weight:600;color:var(--orange-dark);width:18px;flex-shrink:0;text-align:right">${i+1}</span>
+      <div style="flex:1;min-width:0">
+        <div style="font-size:12px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${l.nome}</div>
+        <div style="display:flex;align-items:center;gap:6px;margin-top:4px">
+          <div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:${Math.round(l.coletas/max*100)}%;background:#FFBA86"></div></div>
+        </div>
+      </div>
+      <span style="font-family:'Libre Caslon Text',serif;font-size:15px;flex-shrink:0">${l.coletas.toLocaleString('pt-BR')}</span>
+    </div>`).join('');
+}
+
+function buildBottom10(){
+  const el=document.getElementById('bottom10-table');
+  if(!el)return;
+  el.innerHTML=BOTTOM10.map((l,i)=>`
+    <div style="display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid rgba(0,0,0,0.04)">
+      <span style="font-size:11px;font-weight:600;color:#ccc;width:18px;flex-shrink:0;text-align:right">${i+1}</span>
+      <div style="flex:1;min-width:0">
+        <div style="font-size:12px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--text-mid)">${l.nome}</div>
+        <div style="display:flex;align-items:center;gap:6px;margin-top:4px">
+          <div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:${Math.max(3,Math.round(l.coletas/10*100))}%;background:#e0e0e0"></div></div>
+        </div>
+      </div>
+      <span style="font-family:'Libre Caslon Text',serif;font-size:15px;flex-shrink:0;color:#bbb">${l.coletas}</span>
+    </div>`).join('');
+}
+
+function buildFalhasChart(){
+  const el=document.getElementById('falhas-chart');
+  if(!el)return;
+  el.innerHTML=FALHAS_MOTIVOS.map(f=>`
+    <div class="falha-row">
+      <div style="width:10px;height:10px;border-radius:2px;background:${f.color};flex-shrink:0"></div>
+      <div style="flex:1;min-width:0">
+        <div style="font-size:12px;font-weight:500;margin-bottom:5px">${f.motivo}</div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:${Math.round(f.pct/83.1*100)}%;background:${f.color}"></div></div>
+        </div>
+      </div>
+      <div style="text-align:right;flex-shrink:0;min-width:70px">
+        <div style="font-family:'Libre Caslon Text',serif;font-size:14px">${f.total.toLocaleString('pt-BR')}</div>
+        <div style="font-size:11px;color:var(--text-light)">${f.pct}%</div>
+      </div>
+    </div>`).join('');
+}
+
+function buildFalhasMes(){
+  const el=document.getElementById('c_falhas_mes');
+  if(!el)return;
+  const ex=Chart.getChart(el);if(ex)ex.destroy();
+  new Chart(el,{
+    type:'bar',
+    data:{
+      labels:FALHAS_MES.labels,
+      datasets:[
+        {label:'Resíduo não encontrado',data:FALHAS_MES.wnf,backgroundColor:'#FFBA86',borderRadius:4,stack:'s'},
+        {label:'Outros motivos',data:FALHAS_MES.total.map((t,i)=>t-FALHAS_MES.wnf[i]),backgroundColor:'#e8e8e8',borderRadius:4,stack:'s'},
+      ]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:true,position:'bottom',labels:{usePointStyle:false,boxWidth:10,font:{size:11},color:'#999'}},
+        tooltip:{mode:'index',intersect:false}
+      },
+      scales:{
+        x:{grid:{display:false},border:{display:false},ticks:{color:'#999'}},
+        y:{beginAtZero:true,grid:{color:'rgba(0,0,0,0.05)'},border:{display:false},ticks:{color:'#999'}}
+      }
+    }
+  });
+}
+
+// Potencial simulator
+function initSimulator(){
+  var slider=document.getElementById('sim-slider');
+  if(!slider||slider._init)return;
+  slider._init=true;
+  var BASE_CO2=526;
+  var TOTAL_TONS=393.6;
+  var chart=null;
+
+  function update(){
+    var pct=parseInt(slider.value);
+    var tons=Math.round(TOTAL_TONS*pct/100*10)/10;
+    var add=Math.round(tons*2.059);
+
+    document.getElementById('sim-pct-label').textContent=pct+'%';
+    document.getElementById('sim-add-label').textContent=add>0?add.toLocaleString('pt-BR')+' tCO\u2082e':'0 tCO\u2082e';
+
+    var el=document.getElementById('c_sim_chart');
+    if(!el)return;
+
+    if(chart){
+      chart.data.datasets[1].data=[add];
+      chart.update('none');
+      return;
+    }
+
+    chart=new Chart(el,{
+      type:'bar',
+      data:{
+        labels:['CO\u2082 evitado'],
+        datasets:[
+          {label:'Atual',data:[BASE_CO2],backgroundColor:'#8AA5FF',borderRadius:{topLeft:6,bottomLeft:6,topRight:0,bottomRight:0},stack:'s'},
+          {label:'Potencial adicional',data:[add],backgroundColor:'#FFBA86',borderRadius:{topLeft:0,bottomLeft:0,topRight:6,bottomRight:6},stack:'s'},
+        ]
+      },
+      options:{
+        indexAxis:'y',
+        responsive:true,maintainAspectRatio:false,
+        plugins:{
+          legend:{display:false},
+          tooltip:{callbacks:{
+            label:function(ctx){
+              return' '+ctx.dataset.label+': '+ctx.parsed.x.toLocaleString('pt-BR')+' tCO\u2082e';
+            }
+          }}
+        },
+        scales:{
+          x:{min:0,max:1000,grid:{color:'rgba(0,0,0,0.05)'},border:{display:false},
+            ticks:{color:'#999',callback:function(v){return v+' t';}}},
+          y:{grid:{display:false},border:{display:false},ticks:{display:false}}
+        }
+      }
+    });
+  }
+
+  slider.addEventListener('input',update);
+  update();
+}
+
+function showTab(id,btn){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('screen-'+id).classList.add('active');
+  btn.classList.add('active');
+  if(id==='geral'){setTimeout(buildAll,50);}
+  if(id==='rede'){setTimeout(buildEfAll,50);}
+  if(id==='residuos'){setTimeout(function(){buildCo2Line();initSimulator();},50);}
+}
+
+function buildEfAll(){
+  buildEfMensal();
+  buildDow();
+  buildTurnoHeatmap();
+  buildCdMensal();
+  buildEfFalhasChart();
+  buildEfTop10();
+  buildEfBottom10();
+  setTimeout(buildEfFalhasMes,50);
+}
+
+function buildAll(){
+  buildMensal();buildDonut();buildTop10();buildBottom10();
+  buildFalhasChart();buildFalhasMes();buildSazo();
+  setTimeout(buildOxxoTreemap,100);
+}
+
+window.addEventListener('load',()=>{
+  buildTop10();buildBottom10();buildFalhasChart();
+  setTimeout(buildMensal,100);
+  setTimeout(buildDonut,150);
+  setTimeout(buildFalhasMes,200);
+  setTimeout(buildSazo,250);
+  setTimeout(buildOxxoTreemap,300);
+  window.addEventListener('resize',buildOxxoTreemap);
+});
+</script>
+</body>
+</html>
