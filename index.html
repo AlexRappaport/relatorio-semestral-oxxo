@@ -106,6 +106,49 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
   .insight-card{padding:16px;}
   .hdr-div{display:none;}
 }
+
+/* ── TABLET (≤768px) ── */
+@media (max-width: 768px) {
+  .wrapper { padding: 0 16px 40px; }
+  .hdr { padding: 14px 16px; flex-wrap: wrap; gap: 8px; }
+  .hdr-right { gap: 10px; }
+  .hdr-badge { font-size: 10px; padding: 3px 8px; }
+  .nav { padding: 0 16px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .nav-tabs { gap: 4px; }
+  .nav-tab { font-size: 12px; padding: 10px 12px; white-space: nowrap; }
+  .nav-meta { display: none; }
+  .kpi-row { grid-template-columns: repeat(2, 1fr) !important; }
+  .kpi-row.cols4 { grid-template-columns: repeat(2, 1fr) !important; }
+  .chart-row.two, .chart-row.three, .chart-row.one { grid-template-columns: 1fr !important; }
+  .tier-row { grid-template-columns: repeat(2, 1fr) !important; }
+  .screen-header h1 { font-size: 20px; }
+  .data-table { font-size: 12px; }
+  .data-table th, .data-table td { padding: 8px 10px; }
+  .insight-cards { grid-template-columns: 1fr !important; }
+  .headline { font-size: 22px !important; }
+}
+
+/* ── MOBILE (≤480px) ── */
+@media (max-width: 480px) {
+  .wrapper { padding: 0 12px 32px; }
+  .hdr { padding: 12px; }
+  .hdr-title { font-size: 13px; }
+  .hdr-sub { font-size: 10px; }
+  .kpi-row, .kpi-row.cols4 { grid-template-columns: repeat(2, 1fr) !important; gap: 8px; }
+  .kpi-card { padding: 14px 16px; }
+  .kpi-value { font-size: 28px !important; }
+  .tier-row { grid-template-columns: 1fr !important; }
+  .chart-row { gap: 10px !important; }
+  .chart-card { padding: 16px !important; }
+  .chart-title { font-size: 16px !important; }
+  .screen-header h1 { font-size: 18px; }
+  .screen-header p { font-size: 12px; }
+  .data-table { font-size: 11px; }
+  .data-table th, .data-table td { padding: 6px 8px; }
+  .headline { font-size: 18px !important; line-height: 1.4 !important; }
+  .insight-card { padding: 16px !important; }
+  .nav-tab { font-size: 11px; padding: 8px 10px; }
+}
 </style>
 </head>
 <body>
@@ -507,7 +550,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 
   <!-- ESCALA DO IMPACTO -->
   <div class="sec-label">Escala do impacto</div>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px">
+  <div class="resp-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px">
 
     <div class="chart-card" style="display:flex;flex-direction:column;gap:8px;padding:24px;border-top:3px solid var(--orange-dark)">
       <div style="width:36px;height:36px;background:#fdf0e6;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:2px">
@@ -689,7 +732,7 @@ fill="#bacaff" stroke="none">
 
   <div class="insight-black">
     <div class="tag">● O que 7 meses de dados revelam</div>
-    <div class="headline">A rede cresceu 75%. Ajustar a frequência de coleta é a prioridade para uma operação sem falhas.</div>
+    <div class="headline">A rede cresceu 75%. Os dados mostram o caminho para uma operação sem falhas.</div>
     <div class="body">Em 7 meses, a Musa rastreou 24.335 coletas em 115 lojas OXXO — com MTR, receptor e destinação documentados para cada tonelada. A rede mais que dobrou. Os dados revelam padrões que abrem caminho para uma operação ainda mais eficiente. É isso que esta análise apresenta.</div>
   </div>
 
@@ -743,7 +786,6 @@ fill="#bacaff" stroke="none">
     </div>
   </div>
 
-  <div class="sec-label orange">● Para avançar juntos</div>
   <div class="sec-label orange">● Para avançar juntos</div>
   <div class="insight-cards">
     <div class="insight-card">
